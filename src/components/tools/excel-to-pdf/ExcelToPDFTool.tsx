@@ -108,6 +108,7 @@ export function ExcelToPDFTool({ className = '' }: ExcelToPDFToolProps) {
 
         cancelledRef.current = false;
         setStatus('processing');
+        setPreloadStatus(prev => prev === 'error' ? 'idle' : prev);
         setProgress(20);
         setProgressMessage('Converting Excel to PDF...');
         setError(null);
@@ -132,6 +133,10 @@ export function ExcelToPDFTool({ className = '' }: ExcelToPDFToolProps) {
 
             if (output.success && output.result) {
                 setResult(output.result);
+                setError(null);
+                setPreloadStatus('complete');
+                setPreloadProgress(100);
+                setPreloadMessage('');
                 setStatus('complete');
             } else {
                 setError(output.error?.message || 'Failed to convert Excel to PDF.');
@@ -223,7 +228,7 @@ export function ExcelToPDFTool({ className = '' }: ExcelToPDFToolProps) {
                 <ProcessingProgress progress={progress} status={status} message={progressMessage} onCancel={handleCancel} showPercentage />
             )}
 
-            {!isProcessing && preloadStatus === 'processing' && (
+            {!isProcessing && status !== 'complete' && !result && preloadStatus === 'processing' && (
                 <ProcessingProgress
                     progress={preloadProgress}
                     status={preloadStatus}

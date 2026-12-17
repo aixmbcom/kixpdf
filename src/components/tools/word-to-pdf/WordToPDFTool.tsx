@@ -142,6 +142,7 @@ export function WordToPDFTool({ className = '' }: WordToPDFToolProps) {
 
         cancelledRef.current = false;
         setStatus('processing');
+        setPreloadStatus(prev => prev === 'error' ? 'idle' : prev);
         setProgress(0);
         setError(null);
         setResult(null);
@@ -165,6 +166,10 @@ export function WordToPDFTool({ className = '' }: WordToPDFToolProps) {
 
             if (output.success && output.result) {
                 setResult(output.result);
+                setError(null);
+                setPreloadStatus('complete');
+                setPreloadProgress(100);
+                setPreloadMessage('');
                 setStatus('complete');
             } else {
                 setError(output.error?.message || t('errors.conversionFailed') || 'Failed to convert Word to PDF.');
@@ -281,7 +286,7 @@ export function WordToPDFTool({ className = '' }: WordToPDFToolProps) {
                 />
             )}
 
-            {!isProcessing && preloadStatus !== 'idle' && (
+            {!isProcessing && status !== 'complete' && !result && preloadStatus !== 'idle' && preloadStatus !== 'error' && (
                 <ProcessingProgress
                     progress={preloadProgress}
                     status={preloadStatus}

@@ -107,6 +107,7 @@ export function RTFToPDFTool({ className = '' }: RTFToPDFToolProps) {
 
         cancelledRef.current = false;
         setStatus('processing');
+        setPreloadStatus(prev => prev === 'error' ? 'idle' : prev);
         setProgress(0);
         setError(null);
         setResult(null);
@@ -130,6 +131,10 @@ export function RTFToPDFTool({ className = '' }: RTFToPDFToolProps) {
 
             if (output.success && output.result) {
                 setResult(output.result);
+                setError(null);
+                setPreloadStatus('complete');
+                setPreloadProgress(100);
+                setPreloadMessage('');
                 setStatus('complete');
             } else {
                 setError(output.error?.message || 'Failed to convert RTF to PDF.');
@@ -215,7 +220,7 @@ export function RTFToPDFTool({ className = '' }: RTFToPDFToolProps) {
                 <ProcessingProgress progress={progress} status={status} message={progressMessage} onCancel={handleCancel} showPercentage />
             )}
 
-            {!isProcessing && preloadStatus !== 'idle' && (
+            {!isProcessing && status !== 'complete' && !result && preloadStatus !== 'idle' && preloadStatus !== 'error' && (
                 <ProcessingProgress
                     progress={preloadProgress}
                     status={preloadStatus}
