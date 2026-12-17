@@ -13,7 +13,7 @@
  * - GitHub Pages: Serves decompressed originals (but lacks COOP/COEP headers)
  */
 
-import { createReadStream, createWriteStream, readdirSync, existsSync, statSync } from 'fs';
+import { createReadStream, createWriteStream, readdirSync, existsSync, statSync, readFileSync, writeFileSync } from 'fs';
 import { join } from 'path';
 import { createGunzip } from 'zlib';
 import { pipeline } from 'stream/promises';
@@ -48,6 +48,17 @@ async function main() {
     if (!existsSync(WASM_DIR)) {
         console.log(`[postbuild] No libreoffice-wasm directory found at ${WASM_DIR}, skipping.`);
         return;
+    }
+
+    // Reassemble split archives (soffice.wasm.bin.gz is stored as .part1/.part2
+    // because the 46MB file exceeds the GitHub API upload limit)
+    for (const base of ['soffice.wasm.bin.gz', 'soffice.data.bin.gz']) {
+        const dest = join(WASM_DIR, base);
+        const p1 = dest + '.part1', p2 = dest + '.part2';
+        if (!existsSync(dest) && existsSync(p1) && existsSync(p2)) {
+            console.log(`[postbuild] Reassembling ${base} from parts...`);
+            writeFileSync(dest, Buffer.concat([readFileSync(p1), readFileSync(p2)]));
+        }
     }
 
     const files = readdirSync(WASM_DIR).filter(f => f.endsWith('.gz'));
