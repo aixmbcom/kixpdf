@@ -839,9 +839,8 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
             className="flex items-center gap-2 hover:opacity-80 transition-opacity shrink-0"
             title={isZh ? '返回首页' : 'Home'}
           >
-            <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-[hsl(var(--color-primary))] to-[hsl(var(--color-accent))] shadow-sm">
-              <Sparkles className="h-4 w-4 text-white" />
-            </div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/icon-192.png" alt="" width={28} height={28} className="h-7 w-7 rounded-lg shadow-sm" />
             <span className="font-bold text-sm tracking-tight hidden sm:inline text-[hsl(var(--color-foreground))]">
               KixPDF <span className="text-[hsl(var(--color-primary))] font-medium">Studio</span>
             </span>

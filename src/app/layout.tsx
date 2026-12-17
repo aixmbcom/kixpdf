@@ -29,7 +29,7 @@ export default function RootLayout({
       <head>
         <meta charSet="utf-8" />
         <meta name="color-scheme" content="light dark" />
-        <meta name="theme-color" content="#0a0a0a" />
+        <meta name="theme-color" content="#0a2e7a" />
         <meta name="baidu-site-verification" content="codeva-Npu6pxIVUn" />
         <style dangerouslySetInnerHTML={{ __html: 'html{scrollbar-gutter:stable}' }} />
         <script
