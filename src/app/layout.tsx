@@ -5,6 +5,26 @@ import { siteConfig } from '@/config/site';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
+  title: 'Free PDF Tools Online — Merge, Compress, Convert PDF | KixPDF',
+  description:
+    'Merge, split, compress, convert and edit PDF files free online. 130+ tools run in your browser — no upload, no sign-up, files stay private.',
+  alternates: { canonical: 'https://pdf.kixtools.com/' },
+  openGraph: {
+    title: 'Free PDF Tools Online — Merge, Compress, Convert PDF | KixPDF',
+    description:
+      'Merge, split, compress, convert and edit PDF files free online. 130+ tools run in your browser — no upload, no sign-up.',
+    url: 'https://pdf.kixtools.com/',
+    siteName: 'KixPDF',
+    type: 'website',
+    images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: 'KixPDF' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Free PDF Tools Online — Merge, Compress, Convert PDF | KixPDF',
+    description:
+      'Merge, split, compress, convert and edit PDF files free online — no upload, no sign-up.',
+    images: ['/images/og-image.png'],
+  },
   icons: {
     icon: [
       { url: '/favicon.svg', type: 'image/svg+xml' },
