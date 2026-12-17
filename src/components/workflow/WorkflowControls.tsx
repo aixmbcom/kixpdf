@@ -173,7 +173,7 @@ export function WorkflowControls({
                 </div>
             );
         }
-        if (!validation.isValid) {
+        if (!validation.isValid && nodes.length > 0) {
             return (
                 <div className="flex items-center gap-1.5 px-2.5 py-1 bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20 rounded-full text-xs font-medium whitespace-nowrap shrink-0">
                     <AlertCircle className="w-3.5 h-3.5" />
@@ -476,7 +476,7 @@ export function WorkflowControls({
             )}
 
             {/* Validation errors */}
-            {validation.errors.length > 0 && !isRunning && executionState.status !== 'error' && (
+            {validation.errors.length > 0 && nodes.length > 0 && !isRunning && executionState.status !== 'error' && (
                 <div className="px-4 py-2 bg-yellow-50 border-b border-yellow-200">
                     <div className="flex items-start gap-2">
                         <AlertCircle className="w-4 h-4 text-yellow-600 mt-0.5 flex-shrink-0" />
@@ -491,7 +491,7 @@ export function WorkflowControls({
             )}
 
             {/* Validation warnings */}
-            {validation.warnings.length > 0 && !isRunning && executionState.status !== 'error' && (
+            {validation.warnings.length > 0 && nodes.length > 0 && !isRunning && executionState.status !== 'error' && (
                 <div className="px-4 py-2 bg-yellow-50 border-b border-yellow-100">
                     <div className="flex items-start gap-2">
                         <AlertCircle className="w-4 h-4 text-yellow-500 mt-0.5 flex-shrink-0" />

@@ -140,6 +140,7 @@
     },
     "fileUploader": {
       "dragDrop": "Przeciągnij i upuść pliki tutaj lub kliknij, aby przeglądać",
+      "maxFiles": "Maks. {count} plików",
       "dropToUpload": "Upuść pliki do przesłania",
       "support": "Wsparcie",
       "paste": "Wklej (Ctrl+V)",
@@ -504,7 +505,7 @@
       "bronzeWax": "Antyczny karmazynowy brąz",
       "enableDoubleKey": "Włącz szyfrowanie podwójnym kluczem certyfikatu (256-bitowa silna blokada)",
       "decryptPasswordHelp": "Ustaw hasło klucza deszyfrującego PFX",
-      "passwordPlaceholder": "Domyślne hasło: pdfcraft",
+      "passwordPlaceholder": "Domyślne hasło: kixpdf",
       "sealCoordinates": "Współrzędne pieczęci: X: {x}px, Y: {y}px",
       "clickToReposition": "Kliknij w dowolnym miejscu, aby zmienić położenie pieczęci woskowej"
     },
@@ -1063,7 +1064,7 @@
       "languages": {
         "supported": {
           "question": "Jakie języki są obsługiwane?",
-          "answer": "KixPDF jest dostępny w 9 językach: angielskim, japońskim, koreańskim, hiszpańskim, francuskim, niemieckim, chińskim, portugalskim i arabskim (z obsługą RTL)."
+          "answer": "KixPDF jest dostępny w 18 językach: angielskim, japońskim, koreańskim, hiszpańskim, francuskim, niemieckim, chińskim, portugalskim i arabskim (z obsługą RTL)."
         },
         "change": {
           "question": "Jak zmienić język?",
@@ -1098,7 +1099,7 @@
       },
       "accessible": {
         "title": "Dostępne wszędzie",
-        "description": "Dostępny w 9 językach i działa na każdym urządzeniu z nowoczesną przeglądarką. Nie wymaga instalacji."
+        "description": "Dostępny w 18 językach i działa na każdym urządzeniu z nowoczesną przeglądarką. Nie wymaga instalacji."
       },
       "free": {
         "title": "Bezpłatne na zawsze",

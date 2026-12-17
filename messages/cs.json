@@ -140,6 +140,7 @@
     },
     "fileUploader": {
       "dragDrop": "Přetáhněte soubory sem nebo klikněte pro procházení",
+      "maxFiles": "Max. {count} souborů",
       "dropToUpload": "Pusťte soubory pro nahrání",
       "support": "Podporované formáty",
       "paste": "Vložit (Ctrl+V)",
@@ -504,7 +505,7 @@
       "bronzeWax": "Starožitný karmínový bronz",
       "enableDoubleKey": "Povolit šifrování certifikátem s dvojitým klíčem (silný 256bitový zámek)",
       "decryptPasswordHelp": "Nastavit heslo k dešifrovacímu klíči PFX",
-      "passwordPlaceholder": "Výchozí heslo: pdfcraft",
+      "passwordPlaceholder": "Výchozí heslo: kixpdf",
       "sealCoordinates": "Souřadnice pečeti: X: {x} px, Y: {y} px",
       "clickToReposition": "Kliknutím kamkoli přemístíte voskovou pečeť"
     },
@@ -1063,7 +1064,7 @@
       "languages": {
         "supported": {
           "question": "Jaké jazyky jsou podporovány?",
-          "answer": "KixPDF je dostupný v 9 jazycích: angličtině, japonštině, korejštině, španělštině, francouzštině, němčině, čínštině, portugalštině a arabštině (s podporou RTL)."
+          "answer": "KixPDF je dostupný v 18 jazycích: angličtině, japonštině, korejštině, španělštině, francouzštině, němčině, čínštině, portugalštině a arabštině (s podporou RTL)."
         },
         "change": {
           "question": "Jak změním jazyk?",
@@ -1098,7 +1099,7 @@
       },
       "accessible": {
         "title": "Dostupné všude",
-        "description": "K dispozici v 9 jazycích a funguje na jakémkoli zařízení s moderním prohlížečem. Bez nutnosti instalace."
+        "description": "K dispozici v 18 jazycích a funguje na jakémkoli zařízení s moderním prohlížečem. Bez nutnosti instalace."
       },
       "free": {
         "title": "Navždy zdarma",

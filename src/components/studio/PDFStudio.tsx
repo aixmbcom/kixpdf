@@ -590,7 +590,7 @@ export const PDFStudio: React.FC<PDFStudioProps> = ({
         zip.file(filename, doc.currentBlob);
       }
       const zipBlob = await zip.generateAsync({ type: 'blob' });
-      const zipName = `pdfcraft_studio_batch_${Date.now()}.zip`;
+      const zipName = `kixpdf_studio_batch_${Date.now()}.zip`;
       await saveBlobFile(zipBlob, zipName);
       notify(
         'success',

@@ -71,11 +71,10 @@ export function ImageToPDFTool({ className = '', imageType }: ImageToPDFToolProp
       switch (imageType.toLowerCase()) {
         case 'jpg':
         case 'jpeg':
-          return ['image/jpeg', '.jpg', '.jpeg'];
         case 'png':
-          return ['image/png', '.png'];
         case 'webp':
-          return ['image/webp', '.webp'];
+          // JPG/PNG/WebP pages accept all three common formats (processor supports them all)
+          return ['image/jpeg', 'image/png', 'image/webp', '.jpg', '.jpeg', '.png', '.webp'];
         case 'bmp':
           return ['image/bmp', '.bmp'];
         case 'tiff':

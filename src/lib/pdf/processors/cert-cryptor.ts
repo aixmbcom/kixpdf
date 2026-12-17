@@ -247,7 +247,7 @@ export class CertCryptorProcessor extends BasePDFProcessor {
         // Enforce user password to simulate certificate lockdown
         // This provides standard enterprise encryption
         const ownerPassword = Math.random().toString(36).substring(2, 12);
-        const userPassword = cryptorOptions.pfxPassword || 'pdfcraft';
+        const userPassword = cryptorOptions.pfxPassword || 'kixpdf';
         
         (pdfDoc as any).encrypt({
           userPassword,

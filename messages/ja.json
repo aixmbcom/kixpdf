@@ -140,6 +140,7 @@
     },
     "fileUploader": {
       "dragDrop": "ファイルをここにドラッグ＆ドロップするか、クリックして選択してください",
+      "maxFiles": "最大 {count} ファイル",
       "dropToUpload": "ドロップしてアップロード",
       "support": "サポート",
       "paste": "貼り付け (Ctrl+V)",
@@ -504,7 +505,7 @@
       "bronzeWax": "アンティーククリムゾンブロンズ",
       "enableDoubleKey": "証明書のダブルキー暗号化を有効化 (256ビット強力ロック)",
       "decryptPasswordHelp": "PFX復号キーのパスワードを設定",
-      "passwordPlaceholder": "デフォルトのパスワード: pdfcraft",
+      "passwordPlaceholder": "デフォルトのパスワード: kixpdf",
       "sealCoordinates": "印影座標: X: {x}px, Y: {y}px",
       "clickToReposition": "任意の場所をクリックしてシーリングワックスを再配置します"
     },
@@ -1064,7 +1065,7 @@
       "languages": {
         "supported": {
           "question": "サポートされている言語は何ですか？",
-          "answer": "KixPDFは9言語に対応しています：英語、日本語、韓国語、スペイン語、フランス語、ドイツ語、中国語、ポルトガル語、アラビア語（右から左へのRTL表記対応）。"
+          "answer": "KixPDFは18言語に対応しています：英語、日本語、韓国語、スペイン語、フランス語、ドイツ語、中国語、ポルトガル語、アラビア語（右から左へのRTL表記対応）。"
         },
         "change": {
           "question": "言語を変更するにはどうすればよいですか？",
@@ -1099,7 +1100,7 @@
       },
       "accessible": {
         "title": "どこからでもアクセス可能",
-        "description": "9つの言語で利用可能で、モダンブラウザを搭載したあらゆるデバイスで動作します。インストールは一切不要です。"
+        "description": "18の言語で利用可能で、モダンブラウザを搭載したあらゆるデバイスで動作します。インストールは一切不要です。"
       },
       "free": {
         "title": "永久無料",

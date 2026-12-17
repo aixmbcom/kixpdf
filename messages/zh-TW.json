@@ -140,6 +140,7 @@
     },
     "fileUploader": {
       "dragDrop": "將檔案拖放到這裡，或點選瀏覽",
+      "maxFiles": "最多 {count} 個檔案",
       "dropToUpload": "放開檔案即可上傳",
       "support": "支援",
       "paste": "貼上 (Ctrl+V)",
@@ -504,7 +505,7 @@
       "bronzeWax": "古铜赤金",
       "enableDoubleKey": "启用證書双钥锁 (256位强加密)",
       "decryptPasswordHelp": "设置解密所持密碼 (PFX 解密密钥)",
-      "passwordPlaceholder": "默認密碼: pdfcraft",
+      "passwordPlaceholder": "默認密碼: kixpdf",
       "sealCoordinates": "数字證書盖印坐标: X: {x}px, Y: {y}px",
       "clickToReposition": "在白纸处点击以重定位印章"
     },
@@ -1063,7 +1064,7 @@
       "languages": {
         "supported": {
           "question": "支援哪些語言？",
-          "answer": "KixPDF 提供 9 種語言版本：英語、日語、韓語、西班牙語、法語、德語、中文、葡萄牙語和阿拉伯語（支援從右到左）。"
+          "answer": "KixPDF 提供 18 種語言版本：英語、日語、韓語、西班牙語、法語、德語、中文、葡萄牙語和阿拉伯語（支援從右到左）。"
         },
         "change": {
           "question": "如何更改語言？",
@@ -1098,7 +1099,7 @@
       },
       "accessible": {
         "title": "隨處可用",
-        "description": "提供 9 種語言版本，可在任何帶有現代瀏覽器的裝置上工作。無需安裝。"
+        "description": "提供 18 種語言版本，可在任何帶有現代瀏覽器的裝置上工作。無需安裝。"
       },
       "free": {
         "title": "永久免費",

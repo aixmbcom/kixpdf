@@ -1,26 +1,29 @@
 'use client';
 
 import dynamic from 'next/dynamic';
+import { useMemo } from 'react';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 import { Home, Wrench, HelpCircle, FileText, GitBranch } from 'lucide-react';
 import { type Locale } from '@/lib/i18n/config';
 
 // 动态导入 WorkflowEditor 以避免 SSR 问题（ReactFlow 需要 window 对象）
-const WorkflowEditor = dynamic(
-    () => import('@/components/workflow/WorkflowEditor').then(mod => mod.WorkflowEditor),
-    {
-        ssr: false,
-        loading: () => (
-            <div className="flex items-center justify-center h-full">
-                <div className="flex flex-col items-center gap-4">
-                    <div className="w-10 h-10 border-3 border-[hsl(var(--color-primary))] border-t-transparent rounded-full animate-spin" />
-                    <p className="text-[hsl(var(--color-muted-foreground))]">Loading workflow editor...</p>
+function createWorkflowEditor(locale: Locale) {
+    return dynamic(
+        () => import('@/components/workflow/WorkflowEditor').then(mod => mod.WorkflowEditor),
+        {
+            ssr: false,
+            loading: () => (
+                <div className="flex items-center justify-center h-full">
+                    <div className="flex flex-col items-center gap-4">
+                        <div className="w-10 h-10 border-3 border-[hsl(var(--color-primary))] border-t-transparent rounded-full animate-spin" />
+                        <p className="text-[hsl(var(--color-muted-foreground))]">{locale === 'zh' || locale === 'zh-TW' ? '正在加载工作流编辑器…' : 'Loading workflow editor...'}</p>
+                    </div>
                 </div>
-            </div>
-        )
-    }
-);
+            )
+        }
+    );
+}
 
 interface WorkflowPageClientProps {
     locale: Locale;
@@ -29,6 +32,7 @@ interface WorkflowPageClientProps {
 export default function WorkflowPageClient({ locale }: WorkflowPageClientProps) {
     const t = useTranslations('common');
     const tWorkflow = useTranslations('workflow');
+    const WorkflowEditor = useMemo(() => createWorkflowEditor(locale), [locale]);
 
     return (
         <div className="h-screen flex flex-col bg-[hsl(var(--color-background))]">

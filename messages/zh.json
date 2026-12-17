@@ -1,8 +1,8 @@
 {
   "metadata": {
     "home": {
-      "title": "KixPDF - 专业 PDF 工具",
-      "description": "免费、私密、基于浏览器。在线合并、编辑 PDF 文件，无需上传到服务器。"
+      "title": "免费PDF工具在线 - 合并、拆分、压缩、转换PDF",
+      "description": "免费PDF工具在线：合并PDF、拆分PDF、压缩PDF、PDF转换、编辑与签名，130+工具全部在浏览器运行，不上传文件、免注册、无水印。"
     },
     "tools": {
       "title": "所有 PDF 工具",
@@ -139,10 +139,11 @@
       "noResults": "未找到工具"
     },
     "fileUploader": {
-      "dragDrop": "Drag and drop files here, or click to browse",
-      "dropToUpload": "Drop files to upload",
-      "support": "Support",
-      "paste": "Paste (Ctrl+V)",
+      "dragDrop": "将文件拖放到这里，或点击浏览选择",
+      "maxFiles": "最多 {count} 个文件",
+      "dropToUpload": "松开即可上传文件",
+      "support": "支持格式",
+      "paste": "粘贴 (Ctrl+V)",
       "encryptedTitle": "此文档已加密",
       "enterPasswordHelp": "请输入密码以解锁并载入：<br/>",
       "passwordPlaceholder": "请输入文档密码",
@@ -504,7 +505,7 @@
       "bronzeWax": "古铜赤金",
       "enableDoubleKey": "启用证书双钥锁 (256位强加密)",
       "decryptPasswordHelp": "设置解密所持密码 (PFX 解密密钥)",
-      "passwordPlaceholder": "默认密码: pdfcraft",
+      "passwordPlaceholder": "默认密码: kixpdf",
       "sealCoordinates": "数字证书盖印坐标: X: {x}px, Y: {y}px",
       "clickToReposition": "在白纸处点击以重定位印章"
     },
@@ -1063,7 +1064,7 @@
       "languages": {
         "supported": {
           "question": "支持哪些语言？",
-          "answer": "KixPDF 提供 9 种语言版本：英语、日语、韩语、西班牙语、法语、德语、中文、葡萄牙语和阿拉伯语（支持从右到左）。"
+          "answer": "KixPDF 提供 18 种语言版本，包括中文、英语、西班牙语、法语、德语、日语、韩语、葡萄牙语和阿拉伯语（支持从右到左）。"
         },
         "change": {
           "question": "如何更改语言？",
@@ -1098,7 +1099,7 @@
       },
       "accessible": {
         "title": "随处可用",
-        "description": "提供 9 种语言版本，可在任何带有现代浏览器的设备上工作。无需安装。"
+        "description": "提供 18 种语言版本，可在任何带有现代浏览器的设备上工作。无需安装。"
       },
       "free": {
         "title": "永久免费",
@@ -1226,7 +1227,7 @@
   },
   "home": {
     "hero": {
-      "title": "所有 PDF 活儿，浏览器里搞定",
+      "title": "所有 PDF 活儿，",
       "highlight": "浏览器里搞定",
       "subtitle": "合并、压缩、转换、签名、编辑全部免费——不上传、免注册、无水印，文件从头到尾都在你自己的设备上。",
       "cta": "看看免费工具"

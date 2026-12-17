@@ -140,6 +140,7 @@
     },
     "fileUploader": {
       "dragDrop": "Seret dan lepas file di sini, atau klik untuk memilih",
+      "maxFiles": "Maks. {count} file",
       "dropToUpload": "Lepaskan file untuk mengunggah",
       "support": "Dukungan",
       "paste": "Tempel (Ctrl+V)",
@@ -504,7 +505,7 @@
       "bronzeWax": "Perunggu Merah Kuno",
       "enableDoubleKey": "Aktifkan Dekripsi Kunci Ganda Sertifikat (Kunci Kuat 256-bit)",
       "decryptPasswordHelp": "Atur Kata Sandi Kunci Dekripsi PFX",
-      "passwordPlaceholder": "Kata sandi bawaan: pdfcraft",
+      "passwordPlaceholder": "Kata sandi bawaan: kixpdf",
       "sealCoordinates": "Koordinat Segel: X: {x}px, Y: {y}px",
       "clickToReposition": "Klik di mana saja untuk memindahkan posisi segel lilin"
     },
@@ -1049,7 +1050,7 @@
       "languages": {
         "supported": {
           "question": "Bahasa apa saja yang didukung?",
-          "answer": "KixPDF tersedia dalam 9 bahasa: Inggris, Jepang, Korea, Spanyol, Prancis, Jerman, Mandarin, Portugis, dan Arab (dengan dukungan RTL)."
+          "answer": "KixPDF tersedia dalam 18 bahasa: Inggris, Jepang, Korea, Spanyol, Prancis, Jerman, Mandarin, Portugis, dan Arab (dengan dukungan RTL)."
         },
         "change": {
           "question": "Bagaimana cara mengubah bahasa?",
@@ -1084,7 +1085,7 @@
       },
       "accessible": {
         "title": "Dapat Diakses di Mana Saja",
-        "description": "Tersedia dalam 9 bahasa dan berfungsi di perangkat apa pun dengan browser modern. Tidak diperlukan instalasi."
+        "description": "Tersedia dalam 18 bahasa dan berfungsi di perangkat apa pun dengan browser modern. Tidak diperlukan instalasi."
       },
       "free": {
         "title": "Gratis Selamanya",

@@ -140,6 +140,7 @@
     },
     "fileUploader": {
       "dragDrop": "Trageți și plasați fișierele aici, sau faceți clic pentru a răsfoi",
+      "maxFiles": "Max. {count} fișiere",
       "dropToUpload": "Plasați fișierele pentru a le încărca",
       "support": "Asistență",
       "paste": "Lipește (Ctrl+V)",
@@ -504,7 +505,7 @@
       "bronzeWax": "Bronz stacojiu antic",
       "enableDoubleKey": "Activați criptarea cu cheie dublă a certificatului (Blocare puternică pe 256 de biți)",
       "decryptPasswordHelp": "Setați parola cheii de decriptare PFX",
-      "passwordPlaceholder": "Parola implicită: pdfcraft",
+      "passwordPlaceholder": "Parola implicită: kixpdf",
       "sealCoordinates": "Coordonate sigiliu: X: {x}px, Y: {y}px",
       "clickToReposition": "Faceți clic oriunde pentru a repoziționa sigiliul de ceară"
     },
@@ -1049,7 +1050,7 @@
       "languages": {
         "supported": {
           "question": "Ce limbi sunt acceptate?",
-          "answer": "KixPDF este disponibil în 9 limbi: engleză, japoneză, coreeană, spaniolă, franceză, germană, chineză, portugheză și arabă (cu suport RTL)."
+          "answer": "KixPDF este disponibil în 18 limbi: engleză, japoneză, coreeană, spaniolă, franceză, germană, chineză, portugheză și arabă (cu suport RTL)."
         },
         "change": {
           "question": "Cum schimb limba?",
@@ -1084,7 +1085,7 @@
       },
       "accessible": {
         "title": "Accesibil de pretutindeni",
-        "description": "Disponibil în 9 limbi și funcționează pe orice dispozitiv cu un browser modern. Nu este necesară instalarea."
+        "description": "Disponibil în 18 limbi și funcționează pe orice dispozitiv cu un browser modern. Nu este necesară instalarea."
       },
       "free": {
         "title": "Gratuit pentru totdeauna",

@@ -609,7 +609,7 @@ export const FileUploader: React.FC<FileUploaderProps> = ({
       {multiple && (
         <div className="mt-6 flex flex-wrap gap-2 justify-center">
           <span className="text-xs px-2 py-1 rounded-md bg-[hsl(var(--color-muted))] text-[hsl(var(--color-muted-foreground))]">
-            Max files: {maxFiles}
+            {t('fileUploader.maxFiles', { count: maxFiles })}
           </span>
         </div>
       )}

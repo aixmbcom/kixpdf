@@ -140,6 +140,7 @@
     },
     "fileUploader": {
       "dragDrop": "Drag and drop files here, or click to browse",
+      "maxFiles": "Max files: {count}",
       "dropToUpload": "Drop files to upload",
       "support": "Support",
       "paste": "Paste (Ctrl+V)",
@@ -504,7 +505,7 @@
       "bronzeWax": "Antique Crimson Bronze",
       "enableDoubleKey": "Enable Certificate Double-Key Encryption (256-bit Strong Lock)",
       "decryptPasswordHelp": "Set PFX Decryption Key Password",
-      "passwordPlaceholder": "Default password: pdfcraft",
+      "passwordPlaceholder": "Default password: kixpdf",
       "sealCoordinates": "Seal Coordinates: X: {x}px, Y: {y}px",
       "clickToReposition": "Click anywhere to reposition the wax seal"
     },
@@ -1063,7 +1064,7 @@
       "languages": {
         "supported": {
           "question": "What languages are supported?",
-          "answer": "KixPDF is available in 9 languages: English, Japanese, Korean, Spanish, French, German, Chinese, Portuguese, and Arabic (with RTL support)."
+          "answer": "KixPDF is available in 18 languages, including English, Chinese, Spanish, French, German, Japanese, Korean, Portuguese and Arabic (with RTL support)."
         },
         "change": {
           "question": "How do I change the language?",
@@ -1098,7 +1099,7 @@
       },
       "accessible": {
         "title": "Accessible Everywhere",
-        "description": "Available in 9 languages and works on any device with a modern browser. No installation required."
+        "description": "Available in 18 languages and works on any device with a modern browser. No installation required."
       },
       "free": {
         "title": "Free Forever",
