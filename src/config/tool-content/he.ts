@@ -2220,8 +2220,8 @@ export const toolContentHe: Record<string, ToolContent> = {
   },
 
   'redact-pdf': {
-    title: 'Redact PDF',
-    metaDescription: 'Visually blackout, mosaic, or blur sensitive information in PDF files. Irreversible physical rasterization and deep metadata sanitization for privacy protection.',
+    title: 'השחרת PDF (Redact)',
+    metaDescription: 'השחרה, פסיפס או טשטוש של מידע רגיש בקבצי PDF. רסטריזציה פיזית בלתי הפיכה וניקוי מטא-נתונים עמוק להגנה על הפרטיות.',
     keywords: ['redact pdf', 'blackout pdf', 'mosaic pdf', 'blur pdf', 'pdf privacy', 'remove sensitive data', 'secure pdf editor'],
     description: `
       <p>Redact PDF provides a visual, interactive editor to permanently conceal and protect sensitive data in your PDF documents. Drag to mark any confidential area—such as names, addresses, ID numbers, signatures, official seals, financial figures, or portraits—and apply blackout, whiteout, mosaic, or blur effects.</p>

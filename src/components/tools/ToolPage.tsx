@@ -63,30 +63,30 @@ export function ToolPage({ tool, content, locale, children, localizedRelatedTool
         <main id="main-content" className="flex-1" tabIndex={-1}>
           <div className="max-w-7xl mx-auto px-4 pt-24 pb-8">
             {/* Breadcrumb Navigation */}
-            <nav aria-label="Breadcrumb" className="mb-4 flex items-center text-sm text-[hsl(var(--color-muted-foreground))] animate-in fade-in slide-in-from-top-4 duration-500 delay-100">
+            <nav aria-label="Breadcrumb" className="mb-4 flex flex-wrap items-center gap-y-1 text-sm text-[hsl(var(--color-muted-foreground))] animate-in fade-in slide-in-from-top-4 duration-500 delay-100">
               <Link
-                href={`/${locale}`}
-                className="flex items-center hover:text-[hsl(var(--color-primary))] transition-colors"
+                href={`/${locale}/`}
+                className="flex shrink-0 items-center hover:text-[hsl(var(--color-primary))] transition-colors"
                 title={t('common.navigation.home')}
               >
                 <Home className="w-4 h-4" />
               </Link>
-              <ChevronRight className="w-4 h-4 mx-2 text-[hsl(var(--color-border))]" />
+              <ChevronRight className="w-4 h-4 mx-1 sm:mx-2 shrink-0 text-[hsl(var(--color-border))]" />
               <Link
-                href={`/${locale}/tools`}
+                href={`/${locale}/tools/`}
                 className="hover:text-[hsl(var(--color-primary))] transition-colors"
               >
                 {t('common.navigation.tools')}
               </Link>
-              <ChevronRight className="w-4 h-4 mx-2 text-[hsl(var(--color-border))]" />
+              <ChevronRight className="w-4 h-4 mx-1 sm:mx-2 shrink-0 text-[hsl(var(--color-border))]" />
               <Link
-                href={`/${locale}/tools/category/${tool.category}`}
+                href={`/${locale}/tools/category/${tool.category}/`}
                 className="hover:text-[hsl(var(--color-primary))] transition-colors"
               >
                 {t(`home.categories.${categoryTranslationKeys[tool.category]}`)}
               </Link>
-              <ChevronRight className="w-4 h-4 mx-2 text-[hsl(var(--color-border))]" />
-              <span className="font-medium text-[hsl(var(--color-foreground))] truncate max-w-[200px] sm:max-w-md" aria-current="page">
+              <ChevronRight className="w-4 h-4 mx-1 sm:mx-2 shrink-0 text-[hsl(var(--color-border))]" />
+              <span className="font-medium text-[hsl(var(--color-foreground))] break-words min-w-0 sm:truncate sm:max-w-md" aria-current="page">
                 {content.title || toolDisplayName}
               </span>
             </nav>
@@ -426,7 +426,7 @@ function RelatedToolsSection({ tools, locale, localizedRelatedTools }: RelatedTo
           return (
             <a
               key={tool.id}
-              href={`/${locale}/tools/${tool.slug}`}
+              href={`/${locale}/tools/${tool.slug}/`}
               className="block group"
             >
               <Card hover clickable className="h-full glass-card transition-all duration-300 group-hover:-translate-y-1">

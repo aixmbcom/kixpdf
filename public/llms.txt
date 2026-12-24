@@ -3,146 +3,146 @@
 > 130+ free PDF tools that run entirely in your browser at https://pdf.kixtools.com — merge, split, compress, convert, edit, sign and secure PDFs with no upload and no sign-up. By AI星码 (https://aixmb.com).
 
 ## Main pages
-- [Home](https://pdf.kixtools.com/en): Free PDF tools online
-- [All tools](https://pdf.kixtools.com/en/tools): Browse all 130+ tools
-- [FAQ](https://pdf.kixtools.com/en/faq)
-- [About](https://pdf.kixtools.com/en/about)
-- [Privacy](https://pdf.kixtools.com/en/privacy): Files are processed locally, never uploaded
+- [Home](https://pdf.kixtools.com/en/): Free PDF tools online
+- [All tools](https://pdf.kixtools.com/en/tools/): Browse all 130+ tools
+- [FAQ](https://pdf.kixtools.com/en/faq/)
+- [About](https://pdf.kixtools.com/en/about/)
+- [Privacy](https://pdf.kixtools.com/en/privacy/): Files are processed locally, never uploaded
 - [Guides](https://pdf.kixtools.com/en/guides/): Step-by-step PDF how-tos (English and Chinese), updated regularly
 
 ## Tools (English)
-- [PDF Multi Tool Online Free](https://pdf.kixtools.com/en/tools/pdf-multi-tool): All-in-one PDF editor: merge, split, organize, delete, rotate, and extract pages in one powerful tool. Free on
-- [Combine Files & Merge PDF Online Free](https://pdf.kixtools.com/en/tools/merge-pdf): Combine multiple PDF files, images (JPG/PNG), Office documents (Word/Excel/PPT), and text into one unified PDF
-- [Rotate by Custom Degrees Online Free](https://pdf.kixtools.com/en/tools/rotate-custom): Rotate PDF pages by any angle. Precise custom rotation for straightening scanned documents. Free online, no up
-- [Grid Combine PDF Online Free](https://pdf.kixtools.com/en/tools/grid-combine): Combine multiple PDF files onto single pages with a flexible grid layout. Arrange 2, 4, 6, 9 or more PDFs per 
-- [Split PDF Online Free](https://pdf.kixtools.com/en/tools/split-pdf): Split PDF files into multiple documents. Extract specific pages or divide by page ranges. Free online, no uplo
-- [Compress PDF Online Free](https://pdf.kixtools.com/en/tools/compress-pdf): Reduce PDF file size while maintaining quality. Free online PDF compressor for smaller files. Free online, no 
-- [Edit PDF Online Free](https://pdf.kixtools.com/en/tools/edit-pdf): Directly edit PDF text and images online. Click paragraphs to edit in-place with live reflow, replace images, 
-- [JPG to PDF Online Free](https://pdf.kixtools.com/en/tools/jpg-to-pdf): Convert JPG images to PDF. Combine multiple JPG files into a single PDF document. Free online, no upload — fil
-- [Sign PDF Online Free](https://pdf.kixtools.com/en/tools/sign-pdf): Add electronic signatures to PDF documents. Draw, type, or upload your signature. Free online, no upload — fil
-- [Crop PDF Online Free](https://pdf.kixtools.com/en/tools/crop-pdf): Crop PDF pages to remove margins and unwanted areas. Trim PDF documents precisely. Free online, no upload — fi
-- [Extract Pages Online Free](https://pdf.kixtools.com/en/tools/extract-pages): Extract specific pages from PDF files. Select and save individual pages as new documents. Free online, no uplo
-- [Organize PDF Online Free](https://pdf.kixtools.com/en/tools/organize-pdf): Reorder, duplicate, and delete PDF pages. Drag and drop to reorganize your documents. Free online, no upload —
-- [Delete Pages Online Free](https://pdf.kixtools.com/en/tools/delete-pages): Remove unwanted pages from PDF files. Select and delete specific pages easily. Free online, no upload — files 
-- [Edit Bookmarks Online Free](https://pdf.kixtools.com/en/tools/bookmark): Add, edit, and manage PDF bookmarks. Create navigation structure for your documents. Free online, no upload — 
-- [Table of Contents Online Free](https://pdf.kixtools.com/en/tools/table-of-contents): Generate a table of contents for your PDF. Create clickable navigation from bookmarks. Free online, no upload 
-- [Page Numbers Online Free](https://pdf.kixtools.com/en/tools/page-numbers): Add page numbers to PDF documents. Customize position, format, and starting number. Free online, no upload — f
-- [Add Watermark Online Free](https://pdf.kixtools.com/en/tools/add-watermark): Add text or image watermarks to PDF files. Protect and brand your documents. Free online, no upload — files st
-- [Header & Footer Online Free](https://pdf.kixtools.com/en/tools/header-footer): Add headers and footers to PDF documents. Include page numbers, dates, and custom text. Free online, no upload
-- [Invert Colors Online Free](https://pdf.kixtools.com/en/tools/invert-colors): Invert PDF colors for dark mode reading. Convert documents to negative colors. Free online, no upload — files 
-- [Background Color Online Free](https://pdf.kixtools.com/en/tools/background-color): Change PDF background color. Add colored backgrounds to document pages. Free online, no upload — files stay in
-- [Change Text Color Online Free](https://pdf.kixtools.com/en/tools/text-color): Change text color in PDF documents. Modify the color of all text content. Free online, no upload — files stay 
-- [Add Stamps Online Free](https://pdf.kixtools.com/en/tools/add-stamps): Add stamps to PDF documents. Use preset or custom stamps for approval, review, and more. Free online, no uploa
-- [Remove Annotations Online Free](https://pdf.kixtools.com/en/tools/remove-annotations): Remove annotations from PDF files. Delete comments, highlights, and markup. Free online, no upload — files sta
-- [Form Filler Online Free](https://pdf.kixtools.com/en/tools/form-filler): Fill PDF forms online. Complete interactive PDF forms without printing. Free online, no upload — files stay in
-- [Form Creator Online Free](https://pdf.kixtools.com/en/tools/form-creator): Create fillable PDF forms. Add text fields, checkboxes, and dropdowns to documents. Free online, no upload — f
-- [Remove Blank Pages Online Free](https://pdf.kixtools.com/en/tools/remove-blank-pages): Automatically detect and remove blank pages from PDF documents. Free online, no upload — files stay in your br
-- [Image to PDF Online Free](https://pdf.kixtools.com/en/tools/image-to-pdf): Convert any image to PDF. Support for JPG, PNG, WebP, BMP, TIFF, SVG, and HEIC formats. Free online, no upload
-- [PNG to PDF Online Free](https://pdf.kixtools.com/en/tools/png-to-pdf): Convert PNG images to PDF. Preserve transparency and combine multiple PNG files. Free online, no upload — file
-- [WebP to PDF Online Free](https://pdf.kixtools.com/en/tools/webp-to-pdf): Convert WebP images to PDF. Modern image format conversion with quality preservation. Free online, no upload —
-- [SVG to PDF Online Free](https://pdf.kixtools.com/en/tools/svg-to-pdf): Convert SVG vector graphics to PDF. Preserve scalability and quality. Free online, no upload — files stay in y
-- [BMP to PDF Online Free](https://pdf.kixtools.com/en/tools/bmp-to-pdf): Convert BMP bitmap images to PDF. Legacy format support with quality preservation. Free online, no upload — fi
-- [PSD to PDF Online Free](https://pdf.kixtools.com/en/tools/psd-to-pdf): Convert Adobe Photoshop (PSD) files to PDF format. Supports multiple files and preserves image quality. Free o
-- [HEIC to PDF Online Free](https://pdf.kixtools.com/en/tools/heic-to-pdf): Convert iPhone HEIC photos to PDF. Apple image format conversion made easy. Free online, no upload — files sta
-- [TIFF to PDF Online Free](https://pdf.kixtools.com/en/tools/tiff-to-pdf): Convert TIFF images to PDF. Support for multi-page TIFF files and high-quality conversion. Free online, no upl
-- [Text to PDF Online Free](https://pdf.kixtools.com/en/tools/txt-to-pdf): Convert plain text files to PDF. Customize fonts, margins, and page layout. Free online, no upload — files sta
-- [JSON to PDF Online Free](https://pdf.kixtools.com/en/tools/json-to-pdf): Convert JSON files to formatted PDF. Syntax highlighting and structured output. Free online, no upload — files
-- [Word to PDF Online Free](https://pdf.kixtools.com/en/tools/word-to-pdf): Convert Word documents (DOCX) to PDF. Preserve formatting and layout in your converted documents. Free online,
-- [Excel to PDF Online Free](https://pdf.kixtools.com/en/tools/excel-to-pdf): Convert Excel spreadsheets (XLSX) to PDF. Preserve tables and data in your converted documents. Free online, n
-- [PowerPoint to PDF Online Free](https://pdf.kixtools.com/en/tools/pptx-to-pdf): Convert PowerPoint presentations (PPTX) to PDF. Preserve slides and content for easy sharing. Free online, no 
-- [XPS to PDF Online Free](https://pdf.kixtools.com/en/tools/xps-to-pdf): Convert XPS documents to PDF format. High-fidelity conversion preserving layout and graphics. Free online, no 
-- [RTF to PDF Online Free](https://pdf.kixtools.com/en/tools/rtf-to-pdf): Convert RTF (Rich Text Format) files to PDF. Preserve text formatting in your documents. Free online, no uploa
-- [EPUB to PDF Online Free](https://pdf.kixtools.com/en/tools/epub-to-pdf): Convert EPUB e-books to PDF. Preserve formatting, images, and chapter structure. Free online, no upload — file
-- [MOBI to PDF Online Free](https://pdf.kixtools.com/en/tools/mobi-to-pdf): Convert MOBI e-books to PDF. Support for Kindle format with high-quality rendering. Free online, no upload — f
-- [DJVU to PDF Online Free](https://pdf.kixtools.com/en/tools/djvu-to-pdf): Convert DJVU document files to PDF. High-quality rendering for scanned documents and books. Free online, no up
-- [FB2 to PDF Online Free](https://pdf.kixtools.com/en/tools/fb2-to-pdf): Convert FictionBook (FB2) e-books to PDF. Supports multiple files with high-quality rendering. Free online, no
-- [PDF to JPG Online Free](https://pdf.kixtools.com/en/tools/pdf-to-jpg): Convert PDF pages to JPG images. High-quality extraction with customizable resolution. Free online, no upload 
-- [PDF to PNG Online Free](https://pdf.kixtools.com/en/tools/pdf-to-png): Convert PDF pages to PNG images. Lossless quality with transparency support. Free online, no upload — files st
-- [PDF to WebP Online Free](https://pdf.kixtools.com/en/tools/pdf-to-webp): Convert PDF pages to WebP images. Modern format with excellent compression. Free online, no upload — files sta
-- [PDF to BMP Online Free](https://pdf.kixtools.com/en/tools/pdf-to-bmp): Convert PDF pages to BMP bitmap images. Uncompressed format for maximum compatibility. Free online, no upload 
-- [PDF to TIFF Online Free](https://pdf.kixtools.com/en/tools/pdf-to-tiff): Convert PDF to TIFF images. Professional quality with multi-page support. Free online, no upload — files stay 
-- [PDF to CBZ Online Free](https://pdf.kixtools.com/en/tools/pdf-to-cbz): Convert PDF documents to high-definition Comic Book ZIP archives (.cbz). Built-in Calibre OPF, ComicInfo XML, 
-- [PDF to SVG Online Free](https://pdf.kixtools.com/en/tools/pdf-to-svg): Convert PDF pages to SVG vector graphics. Perfect scalability at any size with individual page export. Free on
-- [PDF to Greyscale Online Free](https://pdf.kixtools.com/en/tools/pdf-to-greyscale): Convert color PDF to greyscale. Reduce file size and prepare for black-and-white printing. Free online, no upl
-- [PDF to JSON Online Free](https://pdf.kixtools.com/en/tools/pdf-to-json): Extract PDF content to JSON format. Get structured data from PDF documents. Free online, no upload — files sta
-- [PDF to PowerPoint Online Free](https://pdf.kixtools.com/en/tools/pdf-to-pptx): Convert PDF to PowerPoint presentation. Each page becomes a high-quality slide. Free online, no upload — files
-- [PDF to Excel Online Free](https://pdf.kixtools.com/en/tools/pdf-to-excel): Convert PDF to Excel spreadsheet. Extract tables to XLSX format. Free online, no upload — files stay in your b
-- [OCR PDF Online Free](https://pdf.kixtools.com/en/tools/ocr-pdf): Make scanned PDFs searchable with OCR. Extract text from images and scanned documents. Free online, no upload 
-- [Alternate Merge Online Free](https://pdf.kixtools.com/en/tools/alternate-merge): Merge PDFs by alternating pages. Combine front and back scans into one document. Free online, no upload — file
-- [Add Attachments Online Free](https://pdf.kixtools.com/en/tools/add-attachments): Embed files in PDF documents. Attach any file type to your PDFs. Free online, no upload — files stay in your b
-- [Extract Attachments Online Free](https://pdf.kixtools.com/en/tools/extract-attachments): Extract embedded files from PDFs. Download all attachments from PDF documents. Free online, no upload — files 
-- [Extract Images from PDF Online Free](https://pdf.kixtools.com/en/tools/extract-images): Extract all embedded images from PDF files. Download individually or as a ZIP archive. Filter small images aut
-- [Edit Attachments Online Free](https://pdf.kixtools.com/en/tools/edit-attachments): Manage PDF attachments. View, rename, and remove embedded files. Free online, no upload — files stay in your b
-- [Divide Pages Online Free](https://pdf.kixtools.com/en/tools/divide-pages): Split PDF pages into multiple sections. Divide pages horizontally or vertically. Free online, no upload — file
-- [Add Blank Page Online Free](https://pdf.kixtools.com/en/tools/add-blank-page): Insert blank pages into PDF documents. Add empty pages at any position. Free online, no upload — files stay in
-- [Reverse Pages Online Free](https://pdf.kixtools.com/en/tools/reverse-pages): Reverse PDF page order. Flip document pages from last to first. Free online, no upload — files stay in your br
-- [Rotate PDF Online Free](https://pdf.kixtools.com/en/tools/rotate-pdf): Rotate PDF pages. Turn pages 90, 180, or 270 degrees. Free online, no upload — files stay in your browser.
-- [Overlay PDF Online Free](https://pdf.kixtools.com/en/tools/overlay-pdf): Overlay or underlay pages from one PDF onto another. Perfect for stamps, letterheads, and layout composition. 
-- [Timestamp PDF Online Free](https://pdf.kixtools.com/en/tools/timestamp-pdf): Add RFC 3161 trusted timestamps to PDF documents. Prove document existence at a specific point in time without
-- [Add Page Labels Online Free](https://pdf.kixtools.com/en/tools/add-page-labels): Apply custom page labels to your PDF catalog. Supports Roman numerals, prefixes, and complex disjoint ranges. 
-- [N-Up PDF Online Free](https://pdf.kixtools.com/en/tools/n-up-pdf): Print multiple PDF pages per sheet. Create 2-up, 4-up, or custom layouts. Free online, no upload — files stay 
-- [Combine to Single Page Online Free](https://pdf.kixtools.com/en/tools/combine-single-page): Stitch PDF pages into one continuous page. Create scrollable single-page documents. Free online, no upload — f
-- [View Metadata Online Free](https://pdf.kixtools.com/en/tools/view-metadata): View PDF document properties. See author, title, dates, and other metadata. Free online, no upload — files sta
-- [Edit Metadata Online Free](https://pdf.kixtools.com/en/tools/edit-metadata): Edit PDF document properties. Change title, author, subject, keywords, creation date, and modification date. F
-- [PDFs to ZIP Online Free](https://pdf.kixtools.com/en/tools/pdf-to-zip): Package multiple PDFs into a ZIP archive. Compress and bundle PDF files. Free online, no upload — files stay i
-- [Compare PDFs Online Free](https://pdf.kixtools.com/en/tools/compare-pdfs): Compare two PDF documents. Highlight differences between versions. Free online, no upload — files stay in your
-- [Posterize PDF Online Free](https://pdf.kixtools.com/en/tools/posterize-pdf): Split large PDF pages into printable tiles. Create posters from PDF pages. Free online, no upload — files stay
-- [Fix Page Size Online Free](https://pdf.kixtools.com/en/tools/fix-page-size): Standardize PDF page sizes. Convert all pages to uniform dimensions. Free online, no upload — files stay in yo
-- [Linearize PDF Online Free](https://pdf.kixtools.com/en/tools/linearize-pdf): Optimize PDF for fast web viewing. Enable progressive loading. Free online, no upload — files stay in your bro
-- [Page Dimensions Online Free](https://pdf.kixtools.com/en/tools/page-dimensions): Analyze PDF page sizes. View dimensions of all pages in your document. Free online, no upload — files stay in 
-- [Remove Restrictions Online Free](https://pdf.kixtools.com/en/tools/remove-restrictions): Remove PDF restrictions. Unlock printing, copying, and editing permissions. Free online, no upload — files sta
-- [Repair PDF Online Free](https://pdf.kixtools.com/en/tools/repair-pdf): Fix corrupted PDF files. Recover and repair damaged documents. Free online, no upload — files stay in your bro
-- [Encrypt PDF Online Free](https://pdf.kixtools.com/en/tools/encrypt-pdf): Password protect PDF files. Add encryption and set permissions. Free online, no upload — files stay in your br
-- [Sanitize PDF Online Free](https://pdf.kixtools.com/en/tools/sanitize-pdf): Remove hidden data from PDFs. Clean metadata, scripts, and sensitive information. Free online, no upload — fil
-- [Find and Redact Online Free](https://pdf.kixtools.com/en/tools/find-and-redact): Search and redact text across all pages of a PDF. Batch redact sensitive information like account numbers, nam
-- [Redact PDF Online Free](https://pdf.kixtools.com/en/tools/redact-pdf): Visually blackout, mosaic, or blur sensitive information in PDF files. Irreversible physical rasterization and
-- [Decrypt PDF Online Free](https://pdf.kixtools.com/en/tools/decrypt-pdf): Remove password from PDF files. Unlock password-protected documents. Free online, no upload — files stay in yo
-- [Flatten PDF Online Free](https://pdf.kixtools.com/en/tools/flatten-pdf): Flatten PDF forms and annotations. Make content non-editable. Free online, no upload — files stay in your brow
-- [Remove Metadata Online Free](https://pdf.kixtools.com/en/tools/remove-metadata): Strip metadata from PDF files. Remove author, dates, and document properties. Free online, no upload — files s
-- [Change Permissions Online Free](https://pdf.kixtools.com/en/tools/change-permissions): Modify PDF permissions. Control printing, copying, and editing access. Free online, no upload — files stay in 
-- [PDF to Word Online Free](https://pdf.kixtools.com/en/tools/pdf-to-docx): Convert PDF to editable Word (DOCX) documents. Preserve formatting and layout. Free online, no upload — files 
-- [PDF to Markdown Online Free](https://pdf.kixtools.com/en/tools/pdf-to-markdown): Convert PDF to Markdown format. Extract text and preserve formatting like headings and lists. Free online, no 
-- [Deskew PDF Online Free](https://pdf.kixtools.com/en/tools/deskew-pdf): Automatically straighten scanned or tilted PDF pages. Fix skewed documents with precision angle detection. Fre
-- [PDF Booklet Creator Online Free](https://pdf.kixtools.com/en/tools/pdf-booklet): Create booklet layouts from PDF for printing. Arrange pages for saddle-stitch binding with multiple grid optio
-- [Rasterize PDF Online Free](https://pdf.kixtools.com/en/tools/rasterize-pdf): Convert PDF pages to high-quality images. Export as PNG, JPEG, or WebP with custom DPI settings. Free online, 
-- [Markdown to PDF Online Free](https://pdf.kixtools.com/en/tools/markdown-to-pdf): Convert Markdown files to beautifully formatted PDF documents. Support for GitHub Flavored Markdown and syntax
-- [Email to PDF Online Free](https://pdf.kixtools.com/en/tools/email-to-pdf): Convert email files (.eml, .msg) to PDF documents. Preserve formatting, inline images, clickable links, and em
-- [CBZ to PDF Online Free](https://pdf.kixtools.com/en/tools/cbz-to-pdf): Convert comic book archives (CBZ) to PDF. Preserve image order and quality for digital comics. Free online, no
-- [PDF to PDF/A Online Free](https://pdf.kixtools.com/en/tools/pdf-to-pdfa): Convert PDF to PDF/A archival format. Ensure long-term document preservation with ISO standards. Free online, 
-- [Font to Outline Online Free](https://pdf.kixtools.com/en/tools/font-to-outline): Remove font dependencies from PDF documents by converting pages to high-quality images. Ensures compatibility 
-- [Extract Tables from PDF Online Free](https://pdf.kixtools.com/en/tools/extract-tables): Detect and extract tables from PDF documents. Export to JSON, Markdown, or CSV formats. Free online, no upload
-- [PDF Layer Manager (OCG) Online Free](https://pdf.kixtools.com/en/tools/ocg-manager): Manage PDF layers (Optional Content Groups). View, toggle, add, delete, and rename layers in your PDF document
-- [PDF Reader Online Free](https://pdf.kixtools.com/en/tools/pdf-reader): Free online PDF reader. View, navigate, zoom, rotate, and print PDF documents directly in your browser. Free o
-- [Digital Signature Online Free](https://pdf.kixtools.com/en/tools/digital-sign-pdf): Add X.509 digital signatures to PDF documents. Sign PDFs with PFX, P12, or PEM certificates for legal validity
-- [Validate Signature Online Free](https://pdf.kixtools.com/en/tools/validate-signature): Verify digital signatures in PDF documents. Check certificate validity, signer information, and document integ
-- [AI PDF Layout Reflower Online Free](https://pdf.kixtools.com/en/tools/ai-pdf-reflower): Re-typeset PDF documents into responsive mobile-friendly layouts. Support Markdown and EPUB export for enhance
-- [Citation Linker Online Free](https://pdf.kixtools.com/en/tools/citation-linker): Scan and activate citation markers in PDFs, converting them into clickable DOI links or page-jump targets. Fre
-- [PDF Vector Extractor Online Free](https://pdf.kixtools.com/en/tools/vector-extractor): Convert PDF into high-fidelity SVG, allowing you to select, recolor, and export vector charts, logos, and grap
-- [Deep Metadata Sanitizer Online Free](https://pdf.kixtools.com/en/tools/deep-sanitize): Thoroughly wipe author metadata, modification logs, hidden layers, and orphan objects from PDFs for maximum pr
-- [3D Booklet & Folding Simulator Online Free](https://pdf.kixtools.com/en/tools/booklet-folding-simulator): Impose multi-page PDFs into foldable print sheets, featuring 3D physical folding animations and saddle-stitch 
-- [PDF to Slide Online Free](https://pdf.kixtools.com/en/tools/pdf-to-slide): Intelligently analyze PDF outlines, extract vector charts, and reconstruct them into fully-editable PPTX prese
-- [Form Logic Designer Online Free](https://pdf.kixtools.com/en/tools/form-logic-designer): Design dynamic behaviors using a glassmorphic node canvas and inject interactive AcroJS logic into PDF forms. 
-- [e-Ink Reader Optimizer Online Free](https://pdf.kixtools.com/en/tools/eink-optimizer): Optimize PDFs for e-Ink screens via background clearing, Otsu binarization, and morphological text dilation. F
-- [Certificate Encrypt & Sign Online Free](https://pdf.kixtools.com/en/tools/cert-cryptor): Secure PDFs using asymmetric public-key certificate encryption, paired with a 3D gold wax-seal imprint and PKC
-- [Double-Sided ID Composer Online Free](https://pdf.kixtools.com/en/tools/passport-id-composer): Instantly compose both front and back sides of ID cards or passports onto a single A4 page with optional anti-
-- [Export Annotations Online Free](https://pdf.kixtools.com/en/tools/annotation-exporter): Extract PDF comments, notes, highlights, and underlines, and structure them into Markdown/JSON notebooks align
-- [Batch Remove Watermarks Online Free](https://pdf.kixtools.com/en/tools/batch-watermark-remover): Physically scrub watermark strings and XObject images from the PDF content stream without messing up layouts. 
-- [Sensitive Data Redaction Online Free](https://pdf.kixtools.com/en/tools/smart-data-redactor): Automatically detect phone numbers, emails, and IDs, overlay opaque masks, and physically erase underlying tex
-- [Auto Generate Bookmarks Online Free](https://pdf.kixtools.com/en/tools/bookmarks-auto-generator): Analyze document layout hierarchy and regex patterns (e.g. Chapter) to generate and inject /Outline bookmark c
-- [Batch Inject Barcodes Online Free](https://pdf.kixtools.com/en/tools/batch-barcode-injector): Generate custom QR/Code128 tags and precisely inject them into bulk PDF pages with aligning guidelines. Free o
-- [Extract Signature & Stamp Online Free](https://pdf.kixtools.com/en/tools/signature-ink-optimizer): Extract handwritten signatures and red corporate stamps from photos, remove paper shadow noise, and export tra
-- [Fix Dead Links Online Free](https://pdf.kixtools.com/en/tools/dead-link-debugger): Scan all URL actions and link annotations in PDF, detect reachability, and inject redirects. Free online, no u
-- [Generate Interactive TOC Online Free](https://pdf.kixtools.com/en/tools/interactive-toc-generator): Generate aesthetic Table of Contents pages, insert them pre-content, and wire internal bidirectional GoTo anch
-- [Invoice Translate & Convert Online Free](https://pdf.kixtools.com/en/tools/global-invoice-parser): Extract currency totals from multi-national invoices, run calculations, and stamp interactive frosted-glass ex
-- [Auto Scan Deskew Online Free](https://pdf.kixtools.com/en/tools/pdf-deskew-aligner): Detect and auto-correct page rotations and alignments on mobile-photo or scanned PDF sheets instantly. Free on
-- [Two-Column Paper Reflow Online Free](https://pdf.kixtools.com/en/tools/pdf-two-column-reflower): Analyze IEEE/ACM double-column paper PDF structures and reflow them into responsive single-column layouts for 
-- [Uniform PDF Page Size Online Free](https://pdf.kixtools.com/en/tools/pdf-page-resizer-uniform): Batch resize and normalize mixed-format A4, A3, and Letter PDF sheets into a uniform target size with proporti
-- [Enhance Handwriting Ink Online Free](https://pdf.kixtools.com/en/tools/handwriting-ink-contrast-booster): Extract blue or black handwriting signatures from photos, bleach yellow paper grain, and dramatically boost in
-- [Calculate Book Spine Width Online Free](https://pdf.kixtools.com/en/tools/pdf-spine-bookbinder): Calculate book spine width based on page count and paper GSM, and generate a printable cover template with spi
-- [Signature Position Guide Online Free](https://pdf.kixtools.com/en/tools/pdf-signature-anchor-helper): Automatically locate signature fields in contracts, and inject interactive hovering guides and anchors for qui
-- [Lossless Drawing Slicing Online Free](https://pdf.kixtools.com/en/tools/pdf-lossless-slicer): Extract a partial region of large PDF CAD drawings, maps, or charts at a low-level, keeping vector resolution 
-- [Grid Scratchpad Canvas Online Free](https://pdf.kixtools.com/en/tools/pdf-scratchpad-canvas): Stitch high-quality grid, ruled, or Cornell note-taking margins to PDF pages for formula derivations and exam 
-- [ID Photo DIY Print Tiler Online Free](https://pdf.kixtools.com/en/tools/photo-tiling-prepress): Crop and tile passport/ID photos onto standard 5" or 6" photo papers, and stamp precise prepress physical crop
+- [PDF Multi Tool Online Free](https://pdf.kixtools.com/en/tools/pdf-multi-tool/): All-in-one PDF editor: merge, split, organize, delete, rotate, and extract pages in one powerful tool. Free on
+- [Combine Files & Merge PDF Online Free](https://pdf.kixtools.com/en/tools/merge-pdf/): Combine multiple PDF files, images (JPG/PNG), Office documents (Word/Excel/PPT), and text into one unified PDF
+- [Rotate by Custom Degrees Online Free](https://pdf.kixtools.com/en/tools/rotate-custom/): Rotate PDF pages by any angle. Precise custom rotation for straightening scanned documents. Free online, no up
+- [Grid Combine PDF Online Free](https://pdf.kixtools.com/en/tools/grid-combine/): Combine multiple PDF files onto single pages with a flexible grid layout. Arrange 2, 4, 6, 9 or more PDFs per 
+- [Split PDF Online Free](https://pdf.kixtools.com/en/tools/split-pdf/): Split PDF files into multiple documents. Extract specific pages or divide by page ranges. Free online, no uplo
+- [Compress PDF Online Free](https://pdf.kixtools.com/en/tools/compress-pdf/): Reduce PDF file size while maintaining quality. Free online PDF compressor for smaller files. Free online, no 
+- [Edit PDF Online Free](https://pdf.kixtools.com/en/tools/edit-pdf/): Directly edit PDF text and images online. Click paragraphs to edit in-place with live reflow, replace images, 
+- [JPG to PDF Online Free](https://pdf.kixtools.com/en/tools/jpg-to-pdf/): Convert JPG images to PDF. Combine multiple JPG files into a single PDF document. Free online, no upload — fil
+- [Sign PDF Online Free](https://pdf.kixtools.com/en/tools/sign-pdf/): Add electronic signatures to PDF documents. Draw, type, or upload your signature. Free online, no upload — fil
+- [Crop PDF Online Free](https://pdf.kixtools.com/en/tools/crop-pdf/): Crop PDF pages to remove margins and unwanted areas. Trim PDF documents precisely. Free online, no upload — fi
+- [Extract Pages Online Free](https://pdf.kixtools.com/en/tools/extract-pages/): Extract specific pages from PDF files. Select and save individual pages as new documents. Free online, no uplo
+- [Organize PDF Online Free](https://pdf.kixtools.com/en/tools/organize-pdf/): Reorder, duplicate, and delete PDF pages. Drag and drop to reorganize your documents. Free online, no upload —
+- [Delete Pages Online Free](https://pdf.kixtools.com/en/tools/delete-pages/): Remove unwanted pages from PDF files. Select and delete specific pages easily. Free online, no upload — files 
+- [Edit Bookmarks Online Free](https://pdf.kixtools.com/en/tools/bookmark/): Add, edit, and manage PDF bookmarks. Create navigation structure for your documents. Free online, no upload — 
+- [Table of Contents Online Free](https://pdf.kixtools.com/en/tools/table-of-contents/): Generate a table of contents for your PDF. Create clickable navigation from bookmarks. Free online, no upload 
+- [Page Numbers Online Free](https://pdf.kixtools.com/en/tools/page-numbers/): Add page numbers to PDF documents. Customize position, format, and starting number. Free online, no upload — f
+- [Add Watermark Online Free](https://pdf.kixtools.com/en/tools/add-watermark/): Add text or image watermarks to PDF files. Protect and brand your documents. Free online, no upload — files st
+- [Header & Footer Online Free](https://pdf.kixtools.com/en/tools/header-footer/): Add headers and footers to PDF documents. Include page numbers, dates, and custom text. Free online, no upload
+- [Invert Colors Online Free](https://pdf.kixtools.com/en/tools/invert-colors/): Invert PDF colors for dark mode reading. Convert documents to negative colors. Free online, no upload — files 
+- [Background Color Online Free](https://pdf.kixtools.com/en/tools/background-color/): Change PDF background color. Add colored backgrounds to document pages. Free online, no upload — files stay in
+- [Change Text Color Online Free](https://pdf.kixtools.com/en/tools/text-color/): Change text color in PDF documents. Modify the color of all text content. Free online, no upload — files stay 
+- [Add Stamps Online Free](https://pdf.kixtools.com/en/tools/add-stamps/): Add stamps to PDF documents. Use preset or custom stamps for approval, review, and more. Free online, no uploa
+- [Remove Annotations Online Free](https://pdf.kixtools.com/en/tools/remove-annotations/): Remove annotations from PDF files. Delete comments, highlights, and markup. Free online, no upload — files sta
+- [Form Filler Online Free](https://pdf.kixtools.com/en/tools/form-filler/): Fill PDF forms online. Complete interactive PDF forms without printing. Free online, no upload — files stay in
+- [Form Creator Online Free](https://pdf.kixtools.com/en/tools/form-creator/): Create fillable PDF forms. Add text fields, checkboxes, and dropdowns to documents. Free online, no upload — f
+- [Remove Blank Pages Online Free](https://pdf.kixtools.com/en/tools/remove-blank-pages/): Automatically detect and remove blank pages from PDF documents. Free online, no upload — files stay in your br
+- [Image to PDF Online Free](https://pdf.kixtools.com/en/tools/image-to-pdf/): Convert any image to PDF. Support for JPG, PNG, WebP, BMP, TIFF, SVG, and HEIC formats. Free online, no upload
+- [PNG to PDF Online Free](https://pdf.kixtools.com/en/tools/png-to-pdf/): Convert PNG images to PDF. Preserve transparency and combine multiple PNG files. Free online, no upload — file
+- [WebP to PDF Online Free](https://pdf.kixtools.com/en/tools/webp-to-pdf/): Convert WebP images to PDF. Modern image format conversion with quality preservation. Free online, no upload —
+- [SVG to PDF Online Free](https://pdf.kixtools.com/en/tools/svg-to-pdf/): Convert SVG vector graphics to PDF. Preserve scalability and quality. Free online, no upload — files stay in y
+- [BMP to PDF Online Free](https://pdf.kixtools.com/en/tools/bmp-to-pdf/): Convert BMP bitmap images to PDF. Legacy format support with quality preservation. Free online, no upload — fi
+- [PSD to PDF Online Free](https://pdf.kixtools.com/en/tools/psd-to-pdf/): Convert Adobe Photoshop (PSD) files to PDF format. Supports multiple files and preserves image quality. Free o
+- [HEIC to PDF Online Free](https://pdf.kixtools.com/en/tools/heic-to-pdf/): Convert iPhone HEIC photos to PDF. Apple image format conversion made easy. Free online, no upload — files sta
+- [TIFF to PDF Online Free](https://pdf.kixtools.com/en/tools/tiff-to-pdf/): Convert TIFF images to PDF. Support for multi-page TIFF files and high-quality conversion. Free online, no upl
+- [Text to PDF Online Free](https://pdf.kixtools.com/en/tools/txt-to-pdf/): Convert plain text files to PDF. Customize fonts, margins, and page layout. Free online, no upload — files sta
+- [JSON to PDF Online Free](https://pdf.kixtools.com/en/tools/json-to-pdf/): Convert JSON files to formatted PDF. Syntax highlighting and structured output. Free online, no upload — files
+- [Word to PDF Online Free](https://pdf.kixtools.com/en/tools/word-to-pdf/): Convert Word documents (DOCX) to PDF. Preserve formatting and layout in your converted documents. Free online,
+- [Excel to PDF Online Free](https://pdf.kixtools.com/en/tools/excel-to-pdf/): Convert Excel spreadsheets (XLSX) to PDF. Preserve tables and data in your converted documents. Free online, n
+- [PowerPoint to PDF Online Free](https://pdf.kixtools.com/en/tools/pptx-to-pdf/): Convert PowerPoint presentations (PPTX) to PDF. Preserve slides and content for easy sharing. Free online, no 
+- [XPS to PDF Online Free](https://pdf.kixtools.com/en/tools/xps-to-pdf/): Convert XPS documents to PDF format. High-fidelity conversion preserving layout and graphics. Free online, no 
+- [RTF to PDF Online Free](https://pdf.kixtools.com/en/tools/rtf-to-pdf/): Convert RTF (Rich Text Format) files to PDF. Preserve text formatting in your documents. Free online, no uploa
+- [EPUB to PDF Online Free](https://pdf.kixtools.com/en/tools/epub-to-pdf/): Convert EPUB e-books to PDF. Preserve formatting, images, and chapter structure. Free online, no upload — file
+- [MOBI to PDF Online Free](https://pdf.kixtools.com/en/tools/mobi-to-pdf/): Convert MOBI e-books to PDF. Support for Kindle format with high-quality rendering. Free online, no upload — f
+- [DJVU to PDF Online Free](https://pdf.kixtools.com/en/tools/djvu-to-pdf/): Convert DJVU document files to PDF. High-quality rendering for scanned documents and books. Free online, no up
+- [FB2 to PDF Online Free](https://pdf.kixtools.com/en/tools/fb2-to-pdf/): Convert FictionBook (FB2) e-books to PDF. Supports multiple files with high-quality rendering. Free online, no
+- [PDF to JPG Online Free](https://pdf.kixtools.com/en/tools/pdf-to-jpg/): Convert PDF pages to JPG images. High-quality extraction with customizable resolution. Free online, no upload 
+- [PDF to PNG Online Free](https://pdf.kixtools.com/en/tools/pdf-to-png/): Convert PDF pages to PNG images. Lossless quality with transparency support. Free online, no upload — files st
+- [PDF to WebP Online Free](https://pdf.kixtools.com/en/tools/pdf-to-webp/): Convert PDF pages to WebP images. Modern format with excellent compression. Free online, no upload — files sta
+- [PDF to BMP Online Free](https://pdf.kixtools.com/en/tools/pdf-to-bmp/): Convert PDF pages to BMP bitmap images. Uncompressed format for maximum compatibility. Free online, no upload 
+- [PDF to TIFF Online Free](https://pdf.kixtools.com/en/tools/pdf-to-tiff/): Convert PDF to TIFF images. Professional quality with multi-page support. Free online, no upload — files stay 
+- [PDF to CBZ Online Free](https://pdf.kixtools.com/en/tools/pdf-to-cbz/): Convert PDF documents to high-definition Comic Book ZIP archives (.cbz). Built-in Calibre OPF, ComicInfo XML, 
+- [PDF to SVG Online Free](https://pdf.kixtools.com/en/tools/pdf-to-svg/): Convert PDF pages to SVG vector graphics. Perfect scalability at any size with individual page export. Free on
+- [PDF to Greyscale Online Free](https://pdf.kixtools.com/en/tools/pdf-to-greyscale/): Convert color PDF to greyscale. Reduce file size and prepare for black-and-white printing. Free online, no upl
+- [PDF to JSON Online Free](https://pdf.kixtools.com/en/tools/pdf-to-json/): Extract PDF content to JSON format. Get structured data from PDF documents. Free online, no upload — files sta
+- [PDF to PowerPoint Online Free](https://pdf.kixtools.com/en/tools/pdf-to-pptx/): Convert PDF to PowerPoint presentation. Each page becomes a high-quality slide. Free online, no upload — files
+- [PDF to Excel Online Free](https://pdf.kixtools.com/en/tools/pdf-to-excel/): Convert PDF to Excel spreadsheet. Extract tables to XLSX format. Free online, no upload — files stay in your b
+- [OCR PDF Online Free](https://pdf.kixtools.com/en/tools/ocr-pdf/): Make scanned PDFs searchable with OCR. Extract text from images and scanned documents. Free online, no upload 
+- [Alternate Merge Online Free](https://pdf.kixtools.com/en/tools/alternate-merge/): Merge PDFs by alternating pages. Combine front and back scans into one document. Free online, no upload — file
+- [Add Attachments Online Free](https://pdf.kixtools.com/en/tools/add-attachments/): Embed files in PDF documents. Attach any file type to your PDFs. Free online, no upload — files stay in your b
+- [Extract Attachments Online Free](https://pdf.kixtools.com/en/tools/extract-attachments/): Extract embedded files from PDFs. Download all attachments from PDF documents. Free online, no upload — files 
+- [Extract Images from PDF Online Free](https://pdf.kixtools.com/en/tools/extract-images/): Extract all embedded images from PDF files. Download individually or as a ZIP archive. Filter small images aut
+- [Edit Attachments Online Free](https://pdf.kixtools.com/en/tools/edit-attachments/): Manage PDF attachments. View, rename, and remove embedded files. Free online, no upload — files stay in your b
+- [Divide Pages Online Free](https://pdf.kixtools.com/en/tools/divide-pages/): Split PDF pages into multiple sections. Divide pages horizontally or vertically. Free online, no upload — file
+- [Add Blank Page Online Free](https://pdf.kixtools.com/en/tools/add-blank-page/): Insert blank pages into PDF documents. Add empty pages at any position. Free online, no upload — files stay in
+- [Reverse Pages Online Free](https://pdf.kixtools.com/en/tools/reverse-pages/): Reverse PDF page order. Flip document pages from last to first. Free online, no upload — files stay in your br
+- [Rotate PDF Online Free](https://pdf.kixtools.com/en/tools/rotate-pdf/): Rotate PDF pages. Turn pages 90, 180, or 270 degrees. Free online, no upload — files stay in your browser.
+- [Overlay PDF Online Free](https://pdf.kixtools.com/en/tools/overlay-pdf/): Overlay or underlay pages from one PDF onto another. Perfect for stamps, letterheads, and layout composition. 
+- [Timestamp PDF Online Free](https://pdf.kixtools.com/en/tools/timestamp-pdf/): Add RFC 3161 trusted timestamps to PDF documents. Prove document existence at a specific point in time without
+- [Add Page Labels Online Free](https://pdf.kixtools.com/en/tools/add-page-labels/): Apply custom page labels to your PDF catalog. Supports Roman numerals, prefixes, and complex disjoint ranges. 
+- [N-Up PDF Online Free](https://pdf.kixtools.com/en/tools/n-up-pdf/): Print multiple PDF pages per sheet. Create 2-up, 4-up, or custom layouts. Free online, no upload — files stay 
+- [Combine to Single Page Online Free](https://pdf.kixtools.com/en/tools/combine-single-page/): Stitch PDF pages into one continuous page. Create scrollable single-page documents. Free online, no upload — f
+- [View Metadata Online Free](https://pdf.kixtools.com/en/tools/view-metadata/): View PDF document properties. See author, title, dates, and other metadata. Free online, no upload — files sta
+- [Edit Metadata Online Free](https://pdf.kixtools.com/en/tools/edit-metadata/): Edit PDF document properties. Change title, author, subject, keywords, creation date, and modification date. F
+- [PDFs to ZIP Online Free](https://pdf.kixtools.com/en/tools/pdf-to-zip/): Package multiple PDFs into a ZIP archive. Compress and bundle PDF files. Free online, no upload — files stay i
+- [Compare PDFs Online Free](https://pdf.kixtools.com/en/tools/compare-pdfs/): Compare two PDF documents. Highlight differences between versions. Free online, no upload — files stay in your
+- [Posterize PDF Online Free](https://pdf.kixtools.com/en/tools/posterize-pdf/): Split large PDF pages into printable tiles. Create posters from PDF pages. Free online, no upload — files stay
+- [Fix Page Size Online Free](https://pdf.kixtools.com/en/tools/fix-page-size/): Standardize PDF page sizes. Convert all pages to uniform dimensions. Free online, no upload — files stay in yo
+- [Linearize PDF Online Free](https://pdf.kixtools.com/en/tools/linearize-pdf/): Optimize PDF for fast web viewing. Enable progressive loading. Free online, no upload — files stay in your bro
+- [Page Dimensions Online Free](https://pdf.kixtools.com/en/tools/page-dimensions/): Analyze PDF page sizes. View dimensions of all pages in your document. Free online, no upload — files stay in 
+- [Remove Restrictions Online Free](https://pdf.kixtools.com/en/tools/remove-restrictions/): Remove PDF restrictions. Unlock printing, copying, and editing permissions. Free online, no upload — files sta
+- [Repair PDF Online Free](https://pdf.kixtools.com/en/tools/repair-pdf/): Fix corrupted PDF files. Recover and repair damaged documents. Free online, no upload — files stay in your bro
+- [Encrypt PDF Online Free](https://pdf.kixtools.com/en/tools/encrypt-pdf/): Password protect PDF files. Add encryption and set permissions. Free online, no upload — files stay in your br
+- [Sanitize PDF Online Free](https://pdf.kixtools.com/en/tools/sanitize-pdf/): Remove hidden data from PDFs. Clean metadata, scripts, and sensitive information. Free online, no upload — fil
+- [Find and Redact Online Free](https://pdf.kixtools.com/en/tools/find-and-redact/): Search and redact text across all pages of a PDF. Batch redact sensitive information like account numbers, nam
+- [Redact PDF Online Free](https://pdf.kixtools.com/en/tools/redact-pdf/): Visually blackout, mosaic, or blur sensitive information in PDF files. Irreversible physical rasterization and
+- [Decrypt PDF Online Free](https://pdf.kixtools.com/en/tools/decrypt-pdf/): Remove password from PDF files. Unlock password-protected documents. Free online, no upload — files stay in yo
+- [Flatten PDF Online Free](https://pdf.kixtools.com/en/tools/flatten-pdf/): Flatten PDF forms and annotations. Make content non-editable. Free online, no upload — files stay in your brow
+- [Remove Metadata Online Free](https://pdf.kixtools.com/en/tools/remove-metadata/): Strip metadata from PDF files. Remove author, dates, and document properties. Free online, no upload — files s
+- [Change Permissions Online Free](https://pdf.kixtools.com/en/tools/change-permissions/): Modify PDF permissions. Control printing, copying, and editing access. Free online, no upload — files stay in 
+- [PDF to Word Online Free](https://pdf.kixtools.com/en/tools/pdf-to-docx/): Convert PDF to editable Word (DOCX) documents. Preserve formatting and layout. Free online, no upload — files 
+- [PDF to Markdown Online Free](https://pdf.kixtools.com/en/tools/pdf-to-markdown/): Convert PDF to Markdown format. Extract text and preserve formatting like headings and lists. Free online, no 
+- [Deskew PDF Online Free](https://pdf.kixtools.com/en/tools/deskew-pdf/): Automatically straighten scanned or tilted PDF pages. Fix skewed documents with precision angle detection. Fre
+- [PDF Booklet Creator Online Free](https://pdf.kixtools.com/en/tools/pdf-booklet/): Create booklet layouts from PDF for printing. Arrange pages for saddle-stitch binding with multiple grid optio
+- [Rasterize PDF Online Free](https://pdf.kixtools.com/en/tools/rasterize-pdf/): Convert PDF pages to high-quality images. Export as PNG, JPEG, or WebP with custom DPI settings. Free online, 
+- [Markdown to PDF Online Free](https://pdf.kixtools.com/en/tools/markdown-to-pdf/): Convert Markdown files to beautifully formatted PDF documents. Support for GitHub Flavored Markdown and syntax
+- [Email to PDF Online Free](https://pdf.kixtools.com/en/tools/email-to-pdf/): Convert email files (.eml, .msg) to PDF documents. Preserve formatting, inline images, clickable links, and em
+- [CBZ to PDF Online Free](https://pdf.kixtools.com/en/tools/cbz-to-pdf/): Convert comic book archives (CBZ) to PDF. Preserve image order and quality for digital comics. Free online, no
+- [PDF to PDF/A Online Free](https://pdf.kixtools.com/en/tools/pdf-to-pdfa/): Convert PDF to PDF/A archival format. Ensure long-term document preservation with ISO standards. Free online, 
+- [Font to Outline Online Free](https://pdf.kixtools.com/en/tools/font-to-outline/): Remove font dependencies from PDF documents by converting pages to high-quality images. Ensures compatibility 
+- [Extract Tables from PDF Online Free](https://pdf.kixtools.com/en/tools/extract-tables/): Detect and extract tables from PDF documents. Export to JSON, Markdown, or CSV formats. Free online, no upload
+- [PDF Layer Manager (OCG) Online Free](https://pdf.kixtools.com/en/tools/ocg-manager/): Manage PDF layers (Optional Content Groups). View, toggle, add, delete, and rename layers in your PDF document
+- [PDF Reader Online Free](https://pdf.kixtools.com/en/tools/pdf-reader/): Free online PDF reader. View, navigate, zoom, rotate, and print PDF documents directly in your browser. Free o
+- [Digital Signature Online Free](https://pdf.kixtools.com/en/tools/digital-sign-pdf/): Add X.509 digital signatures to PDF documents. Sign PDFs with PFX, P12, or PEM certificates for legal validity
+- [Validate Signature Online Free](https://pdf.kixtools.com/en/tools/validate-signature/): Verify digital signatures in PDF documents. Check certificate validity, signer information, and document integ
+- [AI PDF Layout Reflower Online Free](https://pdf.kixtools.com/en/tools/ai-pdf-reflower/): Re-typeset PDF documents into responsive mobile-friendly layouts. Support Markdown and EPUB export for enhance
+- [Citation Linker Online Free](https://pdf.kixtools.com/en/tools/citation-linker/): Scan and activate citation markers in PDFs, converting them into clickable DOI links or page-jump targets. Fre
+- [PDF Vector Extractor Online Free](https://pdf.kixtools.com/en/tools/vector-extractor/): Convert PDF into high-fidelity SVG, allowing you to select, recolor, and export vector charts, logos, and grap
+- [Deep Metadata Sanitizer Online Free](https://pdf.kixtools.com/en/tools/deep-sanitize/): Thoroughly wipe author metadata, modification logs, hidden layers, and orphan objects from PDFs for maximum pr
+- [3D Booklet & Folding Simulator Online Free](https://pdf.kixtools.com/en/tools/booklet-folding-simulator/): Impose multi-page PDFs into foldable print sheets, featuring 3D physical folding animations and saddle-stitch 
+- [PDF to Slide Online Free](https://pdf.kixtools.com/en/tools/pdf-to-slide/): Intelligently analyze PDF outlines, extract vector charts, and reconstruct them into fully-editable PPTX prese
+- [Form Logic Designer Online Free](https://pdf.kixtools.com/en/tools/form-logic-designer/): Design dynamic behaviors using a glassmorphic node canvas and inject interactive AcroJS logic into PDF forms. 
+- [e-Ink Reader Optimizer Online Free](https://pdf.kixtools.com/en/tools/eink-optimizer/): Optimize PDFs for e-Ink screens via background clearing, Otsu binarization, and morphological text dilation. F
+- [Certificate Encrypt & Sign Online Free](https://pdf.kixtools.com/en/tools/cert-cryptor/): Secure PDFs using asymmetric public-key certificate encryption, paired with a 3D gold wax-seal imprint and PKC
+- [Double-Sided ID Composer Online Free](https://pdf.kixtools.com/en/tools/passport-id-composer/): Instantly compose both front and back sides of ID cards or passports onto a single A4 page with optional anti-
+- [Export Annotations Online Free](https://pdf.kixtools.com/en/tools/annotation-exporter/): Extract PDF comments, notes, highlights, and underlines, and structure them into Markdown/JSON notebooks align
+- [Batch Remove Watermarks Online Free](https://pdf.kixtools.com/en/tools/batch-watermark-remover/): Physically scrub watermark strings and XObject images from the PDF content stream without messing up layouts. 
+- [Sensitive Data Redaction Online Free](https://pdf.kixtools.com/en/tools/smart-data-redactor/): Automatically detect phone numbers, emails, and IDs, overlay opaque masks, and physically erase underlying tex
+- [Auto Generate Bookmarks Online Free](https://pdf.kixtools.com/en/tools/bookmarks-auto-generator/): Analyze document layout hierarchy and regex patterns (e.g. Chapter) to generate and inject /Outline bookmark c
+- [Batch Inject Barcodes Online Free](https://pdf.kixtools.com/en/tools/batch-barcode-injector/): Generate custom QR/Code128 tags and precisely inject them into bulk PDF pages with aligning guidelines. Free o
+- [Extract Signature & Stamp Online Free](https://pdf.kixtools.com/en/tools/signature-ink-optimizer/): Extract handwritten signatures and red corporate stamps from photos, remove paper shadow noise, and export tra
+- [Fix Dead Links Online Free](https://pdf.kixtools.com/en/tools/dead-link-debugger/): Scan all URL actions and link annotations in PDF, detect reachability, and inject redirects. Free online, no u
+- [Generate Interactive TOC Online Free](https://pdf.kixtools.com/en/tools/interactive-toc-generator/): Generate aesthetic Table of Contents pages, insert them pre-content, and wire internal bidirectional GoTo anch
+- [Invoice Translate & Convert Online Free](https://pdf.kixtools.com/en/tools/global-invoice-parser/): Extract currency totals from multi-national invoices, run calculations, and stamp interactive frosted-glass ex
+- [Auto Scan Deskew Online Free](https://pdf.kixtools.com/en/tools/pdf-deskew-aligner/): Detect and auto-correct page rotations and alignments on mobile-photo or scanned PDF sheets instantly. Free on
+- [Two-Column Paper Reflow Online Free](https://pdf.kixtools.com/en/tools/pdf-two-column-reflower/): Analyze IEEE/ACM double-column paper PDF structures and reflow them into responsive single-column layouts for 
+- [Uniform PDF Page Size Online Free](https://pdf.kixtools.com/en/tools/pdf-page-resizer-uniform/): Batch resize and normalize mixed-format A4, A3, and Letter PDF sheets into a uniform target size with proporti
+- [Enhance Handwriting Ink Online Free](https://pdf.kixtools.com/en/tools/handwriting-ink-contrast-booster/): Extract blue or black handwriting signatures from photos, bleach yellow paper grain, and dramatically boost in
+- [Calculate Book Spine Width Online Free](https://pdf.kixtools.com/en/tools/pdf-spine-bookbinder/): Calculate book spine width based on page count and paper GSM, and generate a printable cover template with spi
+- [Signature Position Guide Online Free](https://pdf.kixtools.com/en/tools/pdf-signature-anchor-helper/): Automatically locate signature fields in contracts, and inject interactive hovering guides and anchors for qui
+- [Lossless Drawing Slicing Online Free](https://pdf.kixtools.com/en/tools/pdf-lossless-slicer/): Extract a partial region of large PDF CAD drawings, maps, or charts at a low-level, keeping vector resolution 
+- [Grid Scratchpad Canvas Online Free](https://pdf.kixtools.com/en/tools/pdf-scratchpad-canvas/): Stitch high-quality grid, ruled, or Cornell note-taking margins to PDF pages for formula derivations and exam 
+- [ID Photo DIY Print Tiler Online Free](https://pdf.kixtools.com/en/tools/photo-tiling-prepress/): Crop and tile passport/ID photos onto standard 5" or 6" photo papers, and stamp precise prepress physical crop
 
 ## Guides
 - [How to Merge PDF Files Online Free — Without Uploading Them](https://pdf.kixtools.com/en/guides/how-to-merge-pdf-files-without-uploading/): Combine PDFs locally in your browser, no server upload

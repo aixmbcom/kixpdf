@@ -3,6 +3,7 @@ import { setRequestLocale } from 'next-intl/server';
 import { locales, type Locale } from '@/lib/i18n/config';
 import { generateBaseMetadata } from '@/lib/seo';
 import StudioPageClient from './StudioPageClient';
+import { Footer } from '@/components/layout/Footer';
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -33,5 +34,10 @@ export default async function StudioPage({ params }: StudioPageProps) {
   // Enable static rendering
   setRequestLocale(locale);
 
-  return <StudioPageClient locale={locale as Locale} />;
+  return (
+    <>
+      <StudioPageClient locale={locale as Locale} />
+      <Footer locale={locale as Locale} />
+    </>
+  );
 }

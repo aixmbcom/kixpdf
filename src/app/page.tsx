@@ -10,6 +10,13 @@ export default function RootPage() {
 
   useEffect(() => {
     try {
+      // A language the user picked before (header/footer switcher) wins
+      // over the browser language.
+      const saved = localStorage.getItem('pdfcraft-language-preference');
+      if (saved && (locales as readonly string[]).includes(saved)) {
+        router.replace(`/${saved}/`);
+        return;
+      }
       // Get browser language
       const browserLang = navigator.language;
       // Traditional-Chinese regions go to zh-TW, not simplified zh
@@ -19,13 +26,13 @@ export default function RootPage() {
 
       // Check if the language is supported
       if ((locales as readonly string[]).includes(primaryLang)) {
-        router.replace(`/${primaryLang}`);
+        router.replace(`/${primaryLang}/`);
       } else {
-        router.replace(`/${defaultLocale}`);
+        router.replace(`/${defaultLocale}/`);
       }
     } catch (error) {
       // Fallback to default locale if anything goes wrong
-      router.replace(`/${defaultLocale}`);
+      router.replace(`/${defaultLocale}/`);
     }
   }, [router]);
 

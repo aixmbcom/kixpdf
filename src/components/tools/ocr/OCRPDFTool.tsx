@@ -346,7 +346,7 @@ export function OCRPDFTool({ className = '' }: OCRPDFToolProps) {
       // ignore
     }
 
-    router.push(`/${locale}/tools/edit-pdf`);
+    router.push(`/${locale}/tools/edit-pdf/`);
   }, [result, file, router, locale]);
 
   const handleCancel = useCallback(() => {

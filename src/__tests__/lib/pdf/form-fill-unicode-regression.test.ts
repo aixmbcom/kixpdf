@@ -32,7 +32,7 @@ describe('Unicode form appearances', () => {
             expect(saved.getForm().getFields()).toHaveLength(0);
         else
             expect(saved.getForm().getTextField('name').getText()).toBe('中文姓名');
-    });
+    }, 30_000); // CJK font subsetting is slow on CI; default 5s times out
     it('does not download a font for ASCII text', async () => {
         const fetchFont = vi.spyOn(globalThis, 'fetch').mockRejectedValue(new Error('offline'));
         const pdf = await PDFDocument.create();

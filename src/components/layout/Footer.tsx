@@ -7,6 +7,7 @@ import { useTranslations } from 'next-intl';
 import { Shield, Lock, FileCheck, Github, Mail, Globe } from 'lucide-react';
 import { type Locale, locales, localeConfig, getLocalizedPath } from '@/lib/i18n/config';
 import { saveLanguagePreference } from './LanguageSelector';
+import { chromeLabels } from './labels';
 
 export interface FooterProps {
   locale: Locale;
@@ -14,19 +15,20 @@ export interface FooterProps {
 
 export const Footer: React.FC<FooterProps> = ({ locale }) => {
   const t = useTranslations('common');
+  const labels = chromeLabels[locale];
   const currentYear = new Date().getFullYear();
   const router = useRouter();
   const pathname = usePathname();
 
   const footerLinks = [
     {
-      href: locale === 'zh' ? '/zh/guides' : '/en/guides',
-      label: locale === 'zh' ? '指南' : 'Guides',
+      href: locale === 'zh' ? '/zh/guides/' : '/en/guides/',
+      label: labels.guides,
     },
-    { href: `/${locale}/about`, label: t('navigation.about') },
-    { href: `/${locale}/faq`, label: t('navigation.faq') },
-    { href: `/${locale}/privacy`, label: t('navigation.privacy') },
-    { href: `/${locale}/contact`, label: t('navigation.contact') },
+    { href: `/${locale}/about/`, label: t('navigation.about') },
+    { href: `/${locale}/faq/`, label: t('navigation.faq') },
+    { href: `/${locale}/privacy/`, label: t('navigation.privacy') },
+    { href: `/${locale}/contact/`, label: t('navigation.contact') },
   ];
 
   const handleLanguageChange = (newLocale: Locale) => {
@@ -45,7 +47,7 @@ export const Footer: React.FC<FooterProps> = ({ locale }) => {
           {/* Brand Column */}
           <div className="col-span-1 md:col-span-1 flex flex-col gap-6">
             <Link
-              href={`/${locale}`}
+              href={`/${locale}/`}
               className="group flex items-center gap-2.5 text-xl font-bold text-[hsl(var(--color-foreground))]"
               aria-label={`${t('brand')} - ${t('navigation.home')}`}
             >
@@ -73,7 +75,7 @@ export const Footer: React.FC<FooterProps> = ({ locale }) => {
           {/* Quick Links */}
           <div>
             <h3 className="text-sm font-bold uppercase tracking-wider text-[hsl(var(--color-foreground))] mb-6">
-              {locale === 'zh' || locale === 'zh-TW' ? '资源' : 'Resources'}
+              {labels.resources}
             </h3>
             <ul className="flex flex-col gap-3">
               {footerLinks.map((link) => (
@@ -93,7 +95,7 @@ export const Footer: React.FC<FooterProps> = ({ locale }) => {
           {/* Security Features */}
           <div>
             <h3 className="text-sm font-bold uppercase tracking-wider text-[hsl(var(--color-foreground))] mb-6">
-              {locale === 'zh' || locale === 'zh-TW' ? '安全' : 'Security'}
+              {labels.security}
             </h3>
             <ul className="flex flex-col gap-4">
               <li className="flex items-start gap-3">
@@ -101,8 +103,8 @@ export const Footer: React.FC<FooterProps> = ({ locale }) => {
                   <Lock className="h-3 w-3" />
                 </div>
                 <div>
-                  <span className="block text-sm font-medium text-[hsl(var(--color-foreground))]">{locale === 'zh' || locale === 'zh-TW' ? '浏览器本地处理' : 'Client-side processing'}</span>
-                  <span className="text-xs text-[hsl(var(--color-muted-foreground))]">{locale === 'zh' || locale === 'zh-TW' ? '文件不离开你的设备' : 'Files never leave your device'}</span>
+                  <span className="block text-sm font-medium text-[hsl(var(--color-foreground))]">{labels.clientSide}</span>
+                  <span className="text-xs text-[hsl(var(--color-muted-foreground))]">{labels.filesNeverLeave}</span>
                 </div>
               </li>
               <li className="flex items-start gap-3">
@@ -110,8 +112,8 @@ export const Footer: React.FC<FooterProps> = ({ locale }) => {
                   <FileCheck className="h-3 w-3" />
                 </div>
                 <div>
-                  <span className="block text-sm font-medium text-[hsl(var(--color-foreground))]">{locale === 'zh' || locale === 'zh-TW' ? '不上传文件' : 'No file uploads'}</span>
-                  <span className="text-xs text-[hsl(var(--color-muted-foreground))]">{locale === 'zh' || locale === 'zh-TW' ? '100% 私密安全' : '100% private & secure'}</span>
+                  <span className="block text-sm font-medium text-[hsl(var(--color-foreground))]">{labels.noUploads}</span>
+                  <span className="text-xs text-[hsl(var(--color-muted-foreground))]">{labels.privateSecure}</span>
                 </div>
               </li>
             </ul>
@@ -120,7 +122,7 @@ export const Footer: React.FC<FooterProps> = ({ locale }) => {
           {/* Privacy Badge Block */}
           <div className="flex flex-col justify-start">
             <h3 className="text-sm font-bold uppercase tracking-wider text-[hsl(var(--color-foreground))] mb-6">
-              {locale === 'zh' || locale === 'zh-TW' ? '合规' : 'Compliance'}
+              {labels.compliance}
             </h3>
             <div
               className="flex items-center gap-3 p-4 bg-[hsl(var(--color-card))] border border-[hsl(var(--color-border))] rounded-xl shadow-sm"
@@ -174,9 +176,9 @@ export const Footer: React.FC<FooterProps> = ({ locale }) => {
             {t('footer.copyright', { year: currentYear })}
           </p>
           <div className="flex items-center gap-6">
-            <Link href={`/${locale}/terms`} className="text-xs text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]">{locale === 'zh' || locale === 'zh-TW' ? '服务条款' : 'Terms'}</Link>
-            <Link href={`/${locale}/privacy`} className="text-xs text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]">{t('navigation.privacy')}</Link>
-            <Link href={`/${locale}/cookies`} className="text-xs text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]">{locale === 'zh' || locale === 'zh-TW' ? 'Cookie' : 'Cookies'}</Link>
+            <Link href={`/${locale}/terms/`} className="text-xs text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]">{labels.terms}</Link>
+            <Link href={`/${locale}/privacy/`} className="text-xs text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]">{t('navigation.privacy')}</Link>
+            <Link href={`/${locale}/cookies/`} className="text-xs text-[hsl(var(--color-muted-foreground))] hover:text-[hsl(var(--color-foreground))]">{labels.cookies}</Link>
           </div>
         </div>
       </div>

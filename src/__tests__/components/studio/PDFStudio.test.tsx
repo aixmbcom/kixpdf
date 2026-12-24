@@ -195,7 +195,7 @@ describe('PDFStudio Component', () => {
     const file = createDummyPdfFile();
     render(<PDFStudio locale="zh" initialFile={file} />);
 
-    const searchInput = screen.getByPlaceholderText(/搜索全部 67\+ 工具/i);
+    const searchInput = screen.getByPlaceholderText(/搜索全部 130\+ 工具/i);
     fireEvent.change(searchInput, { target: { value: '水印' } });
 
     // Should find matching tools
@@ -214,7 +214,7 @@ describe('PDFStudio Component', () => {
     render(<PDFStudio locale="zh" initialFile={file} />);
 
     // Filter for Word tool
-    const searchInput = screen.getByPlaceholderText(/搜索全部 67\+ 工具/i);
+    const searchInput = screen.getByPlaceholderText(/搜索全部 130\+ 工具/i);
     fireEvent.change(searchInput, { target: { value: 'Word' } });
 
     // Click PDF to Word
@@ -344,7 +344,7 @@ describe('PDFStudio Component', () => {
     expect(screen.getByText(/打包导出全部文档 \(2篇 \.zip\)/i)).toBeInTheDocument();
 
     // Open Merge PDF tool - drawer should show contract_part1.pdf as quick-add option
-    const searchInput = screen.getByPlaceholderText(/搜索全部 67\+ 工具/i);
+    const searchInput = screen.getByPlaceholderText(/搜索全部 130\+ 工具/i);
     fireEvent.change(searchInput, { target: { value: '合并' } });
 
     const mergeBtn = screen.getByTestId('tool-item-merge-pdf');
@@ -368,7 +368,7 @@ describe('PDFStudio Component', () => {
     const file = createDummyPdfFile('test-tools.pdf');
     render(<PDFStudio locale="zh" initialFile={file} />);
 
-    const searchInput = screen.getByPlaceholderText(/搜索全部 67\+ 工具/i);
+    const searchInput = screen.getByPlaceholderText(/搜索全部 130\+ 工具/i);
 
     // 1. Check extract-pages parameters
     fireEvent.change(searchInput, { target: { value: '提取页面' } });

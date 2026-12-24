@@ -3,6 +3,7 @@ import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { locales, type Locale } from '@/lib/i18n/config';
 import { generateBaseMetadata } from '@/lib/seo';
 import WorkflowPageClient from './WorkflowPageClient';
+import { Footer } from '@/components/layout/Footer';
 
 export function generateStaticParams() {
     return locales.map((locale) => ({ locale }));
@@ -31,5 +32,10 @@ export default async function WorkflowPage({ params }: WorkflowPageProps) {
     // Enable static rendering
     setRequestLocale(locale);
 
-    return <WorkflowPageClient locale={locale as Locale} />;
+    return (
+        <>
+            <WorkflowPageClient locale={locale as Locale} />
+            <Footer locale={locale as Locale} />
+        </>
+    );
 }

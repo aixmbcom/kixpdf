@@ -35,7 +35,7 @@ describe('signature guide label encoding', () => {
     const fonts = saved.getPage(0).node.Resources()!.lookup(PDFName.of('Font'), PDFDict);
     const types = fonts.values().map(ref => saved.context.lookup(ref, PDFDict).get(PDFName.of('Subtype'))?.toString());
     expect(types).toContain('/Type0');
-  });
+  }, 30_000); // CJK font subsetting is slow on CI; default 5s times out
   it('keeps ASCII labels independent of a font download', async () => {
     const fetchFont = vi.spyOn(globalThis, 'fetch').mockRejectedValue(new Error('offline'));
     const pdf = await PDFDocument.create();

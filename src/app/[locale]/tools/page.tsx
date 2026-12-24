@@ -4,6 +4,7 @@ import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { locales, type Locale } from '@/lib/i18n/config';
 import { generateToolsListMetadata } from '@/lib/seo';
 import ToolsPageClient from './ToolsPageClient';
+import { Footer } from '@/components/layout/Footer';
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -62,8 +63,13 @@ export default async function ToolsPage({ params }: ToolsPageProps) {
   // Note: searchParams are handled client-side in ToolsPageClient
   // because static export doesn't support server-side searchParams
   return (
-    <Suspense fallback={<ToolsPageFallback />}>
-      <ToolsPageClient locale={locale as Locale} localizedToolContent={localizedToolContent} />
-    </Suspense>
+    <>
+      <Suspense fallback={<ToolsPageFallback />}>
+        <ToolsPageClient locale={locale as Locale} localizedToolContent={localizedToolContent} />
+      </Suspense>
+      {/* Outside Suspense so the footer (Terms/Cookies links) is in the
+          static HTML even though the client list bails to the fallback. */}
+      <Footer locale={locale as Locale} />
+    </>
   );
 }

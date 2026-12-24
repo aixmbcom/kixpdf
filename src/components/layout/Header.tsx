@@ -12,6 +12,7 @@ import { searchTools, SearchResult } from '@/lib/utils/search';
 import { getToolContent } from '@/config/tool-content';
 import { getAllTools } from '@/config/tools';
 import { ThemeToggle } from '@/components/ui/ThemeToggle';
+import { chromeLabels } from './labels';
 
 export interface HeaderProps {
   locale: Locale;
@@ -109,7 +110,7 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
   }, [searchResults, selectedIndex]);
 
   const navigateToTool = useCallback((slug: string) => {
-    router.push(`/${locale}/tools/${slug}`);
+    router.push(`/${locale}/tools/${slug}/`);
     setIsSearchOpen(false);
     setSearchQuery('');
     setSearchResults([]);
@@ -156,18 +157,18 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
   };
 
   const navItems = [
-    { href: `/${locale}`, label: t('navigation.home') },
-    { href: `/${locale}/studio`, label: 'Studio' },
-    { href: `/${locale}/tools`, label: t('navigation.tools') },
-    { href: `/${locale}/workflow`, label: t('navigation.workflow') || 'Workflow' },
+    { href: `/${locale}/`, label: t('navigation.home') },
+    { href: `/${locale}/studio/`, label: 'Studio' },
+    { href: `/${locale}/tools/`, label: t('navigation.tools') },
+    { href: `/${locale}/workflow/`, label: t('navigation.workflow') || 'Workflow' },
     // Guides exist in English and Simplified Chinese only; other locales
     // link to the English guides instead of a missing localized page.
     {
-      href: locale === 'zh' ? '/zh/guides' : '/en/guides',
-      label: locale === 'zh' ? '指南' : 'Guides',
+      href: locale === 'zh' ? '/zh/guides/' : '/en/guides/',
+      label: chromeLabels[locale].guides,
     },
-    { href: `/${locale}/about`, label: t('navigation.about') },
-    { href: `/${locale}/faq`, label: t('navigation.faq') },
+    { href: `/${locale}/about/`, label: t('navigation.about') },
+    { href: `/${locale}/faq/`, label: t('navigation.faq') },
   ];
 
   return (
@@ -178,18 +179,18 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
         }`}
       role="banner"
     >
-      <div className="container mx-auto px-4">
-        <div className="flex h-20 items-center justify-between">
+      <div className="container mx-auto px-3 sm:px-4">
+        <div className="flex h-20 items-center justify-between gap-2">
           {/* Logo and Brand */}
-          <div className="flex flex-1 items-center gap-2">
+          <div className="flex flex-1 min-w-0 items-center gap-2">
             <Link
-              href={`/${locale}`}
-              className="group flex items-center gap-2.5 text-xl font-bold text-[hsl(var(--color-foreground))] hover:opacity-90 transition-opacity"
+              href={`/${locale}/`}
+              className="group flex shrink-0 items-center gap-2 sm:gap-2.5 text-xl font-bold text-[hsl(var(--color-foreground))] hover:opacity-90 transition-opacity"
               aria-label={`${t('brand')} - ${t('navigation.home')}`}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/icon-192.png" alt="" width={36} height={36} className="h-9 w-9 rounded-xl shadow-lg shadow-primary/25 transition-transform group-hover:scale-105" />
-              <span className="text-xl tracking-tight" data-testid="brand-name">
+              <img src="/icon-192.png" alt="" width={36} height={36} className="h-9 w-9 shrink-0 rounded-xl shadow-lg shadow-primary/25 transition-transform group-hover:scale-105" />
+              <span className="text-lg sm:text-xl tracking-tight whitespace-nowrap" data-testid="brand-name">
                 {t('brand')}
               </span>
             </Link>
@@ -203,7 +204,7 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
             aria-label="Main navigation"
           >
             {navItems.map((item) => {
-              const isStudio = item.href.endsWith('/studio');
+              const isStudio = item.href.endsWith('/studio/');
               return (
                 <Link
                   key={item.href}
@@ -226,7 +227,7 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
           </nav>
 
           {/* Right side actions */}
-          <div className="flex flex-1 items-center justify-end gap-3">
+          <div className="flex flex-1 items-center justify-end gap-1 sm:gap-3">
             {/* Search */}
             {showSearch && (
               <div className="relative" ref={searchContainerRef}>
@@ -312,7 +313,9 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
               </div>
             )}
 
-            {/* Recent Files Dropdown */}
+            {/* Recent Files Dropdown (hidden on small phones so the logo
+                and actions fit at 360px) */}
+            <div className="hidden sm:block">
             <RecentFilesDropdown
               locale={locale}
               translations={{
@@ -322,6 +325,7 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
                 processedWith: t('recentFiles.processedWith') || 'Processed with',
               }}
             />
+            </div>
 
             {/* GitHub Repository Link */}
             <a
@@ -369,7 +373,7 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
           >
             <ul className="flex flex-col gap-2 p-2">
               {navItems.map((item) => {
-                const isStudio = item.href.endsWith('/studio');
+                const isStudio = item.href.endsWith('/studio/');
                 return (
                   <li key={item.href}>
                     <Link
