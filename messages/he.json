@@ -1271,13 +1271,13 @@
       "filesUploaded": "Files Uploaded"
     },
     "categories": {
-      "popular": "Popular Tools",
-      "editAnnotate": "Edit & Annotate",
-      "convertToPdf": "Convert to PDF",
-      "convertFromPdf": "Convert from PDF",
-      "organizeManage": "Organize & Manage",
-      "optimizeRepair": "Optimize & Repair",
-      "securePdf": "Secure PDF"
+      "popular": "כלים פופולריים",
+      "editAnnotate": "עריכה והערות",
+      "convertToPdf": "המרה ל-PDF",
+      "convertFromPdf": "המרה מ-PDF",
+      "organizeManage": "ארגון וניהול",
+      "optimizeRepair": "אופטימיזציה ותיקון",
+      "securePdf": "אבטחת PDF"
     }
   },
   "workflow": {

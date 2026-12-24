@@ -983,7 +983,7 @@
   },
   "faqPage": {
     "title": "Frequently Asked Questions",
-    "subtitle": "How KixPDF works, what it costs (nothing), and where your files go (nowhere)",
+    "subtitle": "How {brand} works, what it costs (nothing), and where your files go (nowhere).",
     "searchPlaceholder": "Search FAQs...",
     "noResults": "No FAQs found matching your search.",
     "expandAll": "Expand All",

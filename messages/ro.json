@@ -3102,7 +3102,7 @@
       "allPages": "Toate Paginile",
       "pageNumber": "Pagina {page}",
       "pageInfo": "Pagina {page}",
-      "selectedCount": "{selectat} din {total} selectat",
+      "selectedCount": "{selected} din {total} selectat",
       "selectMatchesToRedact": "Vă rugăm să selectați cel puțin o potrivire pentru a o anonimiza.",
       "redactionOptions": "Opțiuni de anonimizare",
       "redactionColor": "Culoare de mascare",

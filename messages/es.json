@@ -1571,7 +1571,7 @@
       "borderColor": "Color del borde",
       "layoutPreview": "Vista previa del diseño",
       "gridLayoutInfo": "Cuadrícula: {cols} × {rows} ({perSheet} páginas por hoja)",
-      "previewInfo": "{pages} páginas se organizarán en {sheets} hoja(s) con {perSheet} páginas por hoja.",
+      "previewInfo": "{pages} páginas → {sheets} hoja(s) de salida",
       "readingOrder": "Orden de lectura",
       "topToBottom": "↓ De arriba hacia abajo",
       "leftToRight": "→ De izquierda a derecha, luego ↓ hacia abajo",
