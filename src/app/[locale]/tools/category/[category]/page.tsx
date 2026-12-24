@@ -1,4 +1,6 @@
-import { setRequestLocale } from 'next-intl/server';
+import type { Metadata } from 'next';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { generateBaseMetadata } from '@/lib/seo';
 import { locales, type Locale } from '@/lib/i18n/config';
 import { TOOL_CATEGORIES, type ToolCategory } from '@/types/tool';
 import CategoryPageClient from './CategoryPageClient';
@@ -13,18 +15,34 @@ export function generateStaticParams() {
     );
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string; category: string }> }) {
-    const { category } = await params;
+const CATEGORY_KEYS: Record<string, string> = {
+    'edit-annotate': 'editAnnotate',
+    'convert-to-pdf': 'convertToPdf',
+    'convert-from-pdf': 'convertFromPdf',
+    'organize-manage': 'organizeManage',
+    'optimize-repair': 'optimizeRepair',
+    'secure-pdf': 'securePdf',
+};
 
-    const formattedCategory = category
-        .split('-')
-        .map(word => word.charAt(0).toUpperCase() + word.slice(1))
-        .join(' ');
+export async function generateMetadata({ params }: { params: Promise<{ locale: string; category: string }> }): Promise<Metadata> {
+    const { locale, category } = await params;
+    const validLocale = locales.includes(locale as Locale) ? (locale as Locale) : 'en';
+    const key = CATEGORY_KEYS[category];
+    const t = await getTranslations({ locale: validLocale });
+    const name = key ? t(`home.categories.${key}`) : category;
+    const blurb = key ? t(`home.categoriesDescription.${key}`) : '';
 
-    return {
-        title: `${formattedCategory} Tools - KixPDF`,
-        description: `Free online ${formattedCategory} tools. Secure, fast, and easy to use.`,
-    };
+    // Full metadata (canonical + hreflang + OG). Previously this page only
+    // set title/description, so it inherited the root canonical pointing at
+    // the homepage and could not be indexed as its own page.
+    return generateBaseMetadata({
+        locale: validLocale,
+        path: `/tools/category/${category}`,
+        title: validLocale === 'zh' ? `${name} PDF 工具` : `${name} PDF Tools Online Free`,
+        description: blurb
+            ? `${blurb}. ${validLocale === 'zh' ? '免费在线使用，不上传文件，免注册。' : 'Free online, no upload, no sign-up — files stay in your browser.'}`
+            : `Free online ${name} PDF tools. No upload, no sign-up.`,
+    });
 }
 
 export default async function CategoryPage({ params }: { params: Promise<{ locale: string; category: string }> }) {

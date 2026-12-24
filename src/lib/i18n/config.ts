@@ -73,6 +73,12 @@ export function getLocaleFromPath(path: string): Locale | null {
 export function getLocalizedPath(path: string, locale: Locale): string {
   // Remove any existing locale prefix (must be followed by / or end of string)
   const cleanPath = path.replace(localePrefixPattern, '') || '/';
+  // Guides are only published in English and Simplified Chinese; switching
+  // to another language from a guide goes to that language's home page
+  // instead of a non-existent /<locale>/guides/... URL.
+  if (cleanPath.startsWith('/guides') && locale !== 'en' && locale !== 'zh') {
+    return `/${locale}/`;
+  }
   // Normalize the path - ensure it starts with / and handle empty paths
   const normalizedPath = cleanPath === '/'
     ? '/'

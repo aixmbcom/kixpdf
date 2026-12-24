@@ -19,6 +19,10 @@ export const Footer: React.FC<FooterProps> = ({ locale }) => {
   const pathname = usePathname();
 
   const footerLinks = [
+    {
+      href: locale === 'zh' ? '/zh/guides' : '/en/guides',
+      label: locale === 'zh' ? '指南' : 'Guides',
+    },
     { href: `/${locale}/about`, label: t('navigation.about') },
     { href: `/${locale}/faq`, label: t('navigation.faq') },
     { href: `/${locale}/privacy`, label: t('navigation.privacy') },

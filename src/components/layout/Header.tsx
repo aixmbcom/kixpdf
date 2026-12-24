@@ -160,6 +160,12 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
     { href: `/${locale}/studio`, label: 'Studio' },
     { href: `/${locale}/tools`, label: t('navigation.tools') },
     { href: `/${locale}/workflow`, label: t('navigation.workflow') || 'Workflow' },
+    // Guides exist in English and Simplified Chinese only; other locales
+    // link to the English guides instead of a missing localized page.
+    {
+      href: locale === 'zh' ? '/zh/guides' : '/en/guides',
+      label: locale === 'zh' ? '指南' : 'Guides',
+    },
     { href: `/${locale}/about`, label: t('navigation.about') },
     { href: `/${locale}/faq`, label: t('navigation.faq') },
   ];

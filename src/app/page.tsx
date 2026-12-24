@@ -12,7 +12,10 @@ export default function RootPage() {
     try {
       // Get browser language
       const browserLang = navigator.language;
-      const primaryLang = browserLang.split('-')[0];
+      // Traditional-Chinese regions go to zh-TW, not simplified zh
+      const primaryLang = /^zh-(TW|HK|MO)/i.test(browserLang)
+        ? 'zh-TW'
+        : browserLang.split('-')[0];
 
       // Check if the language is supported
       if ((locales as readonly string[]).includes(primaryLang)) {
