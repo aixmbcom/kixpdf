@@ -8,6 +8,7 @@
 - [FAQ](https://pdf.kixtools.com/en/faq)
 - [About](https://pdf.kixtools.com/en/about)
 - [Privacy](https://pdf.kixtools.com/en/privacy): Files are processed locally, never uploaded
+- [Guides](https://pdf.kixtools.com/en/guides/): Step-by-step PDF how-tos (English and Chinese), updated regularly
 
 ## Tools (English)
 - [PDF Multi Tool Online Free](https://pdf.kixtools.com/en/tools/pdf-multi-tool): All-in-one PDF editor: merge, split, organize, delete, rotate, and extract pages in one powerful tool. Free on
@@ -142,6 +143,14 @@
 - [Lossless Drawing Slicing Online Free](https://pdf.kixtools.com/en/tools/pdf-lossless-slicer): Extract a partial region of large PDF CAD drawings, maps, or charts at a low-level, keeping vector resolution 
 - [Grid Scratchpad Canvas Online Free](https://pdf.kixtools.com/en/tools/pdf-scratchpad-canvas): Stitch high-quality grid, ruled, or Cornell note-taking margins to PDF pages for formula derivations and exam 
 - [ID Photo DIY Print Tiler Online Free](https://pdf.kixtools.com/en/tools/photo-tiling-prepress): Crop and tile passport/ID photos onto standard 5" or 6" photo papers, and stamp precise prepress physical crop
+
+## Guides
+- [How to Merge PDF Files Without Uploading Them](https://pdf.kixtools.com/en/guides/how-to-merge-pdf-files-without-uploading/): Combine PDFs locally in your browser, no server upload
+- [How to Compress a PDF for Email (Under 25 MB)](https://pdf.kixtools.com/en/guides/how-to-compress-pdf-for-email/): Shrink oversized PDFs for email and upload portals
+- [How to Convert JPG to PDF on Your Phone](https://pdf.kixtools.com/en/guides/how-to-convert-jpg-to-pdf-on-phone/): Turn phone photos of documents into one PDF, no app needed
+- [如何合并 PDF 文件且不上传到服务器](https://pdf.kixtools.com/zh/guides/how-to-merge-pdf-files-without-uploading/): 在浏览器本地合并 PDF，不上传
+- [PDF 太大发不了邮件？压缩到 25MB 以内的方法](https://pdf.kixtools.com/zh/guides/how-to-compress-pdf-for-email/): 本地压缩 PDF，解决邮箱附件超限
+- [手机上如何把 JPG 照片转成 PDF](https://pdf.kixtools.com/zh/guides/how-to-convert-jpg-to-pdf-on-phone/): 手机照片合成 PDF，免装 App
 
 ## Notes
 - All processing is client-side (browser); user files are never uploaded to a server.
