@@ -1001,7 +1001,7 @@
       "general": {
         "whatIs": {
           "question": "KixPDFとは何ですか？",
-          "answer": "KixPDFは、ブラウザ上で完全に動作する、プライバシーに配慮した無料のPDFツールキットです。PDFの編集、変換、結合、分割、暗号化など、{count}種類以上のプロフェッショナルなツールを、サーバーにファイルをアップロードすることなく提供します。"
+          "answer": "KixPDFは、ブラウザ上で完全に動作する、プライバシーに配慮した無料のPDFツールキットです。PDFの編集、変換、結合、分割、暗号化など、130種類以上のプロフェッショナルなツールを、サーバーにファイルをアップロードすることなく提供します。"
         },
         "isFree": {
           "question": "KixPDFは本当に無料ですか？",
@@ -1567,7 +1567,7 @@
       "borderColor": "枠線の色",
       "layoutPreview": "レイアウトプレビュー",
       "gridLayoutInfo": "グリッド: {cols} × {rows} ({perSheet}ページ/シート)",
-      "previewInfo": "{pages}ページが{sheets}シートに{perSheet}ページずつ配置されます。",
+      "previewInfo": "{pages}ページ → 出力{sheets}シート",
       "readingOrder": "読み順",
       "topToBottom": "↓ 上から下へ",
       "leftToRight": "→ 左から右へ、次に↓下へ",

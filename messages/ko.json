@@ -986,7 +986,7 @@
       "general": {
         "whatIs": {
           "question": "KixPDF는 무엇인가요?",
-          "answer": "KixPDF는 브라우저에서 완전히 실행되는 개인정보 보호형 무료 PDF 툴킷입니다. 서버에 파일을 업로드하지 않고도 PDF 편집, 변환, 병합, 분할, 암호화 등 {count}개 이상의 전문적인 도구를 제공합니다."
+          "answer": "KixPDF는 브라우저에서 완전히 실행되는 개인정보 보호형 무료 PDF 툴킷입니다. 서버에 파일을 업로드하지 않고도 PDF 편집, 변환, 병합, 분할, 암호화 등 130개 이상의 전문적인 도구를 제공합니다."
         },
         "isFree": {
           "question": "KixPDF는 정말 무료인가요?",
@@ -1552,7 +1552,7 @@
       "borderColor": "테두리 색상",
       "layoutPreview": "레이아웃 미리보기",
       "gridLayoutInfo": "격자: {cols} × {rows} (시트당 {perSheet}페이지)",
-      "previewInfo": "{pages}페이지가 시트당 {perSheet}페이지씩 {sheets}장에 배치됩니다.",
+      "previewInfo": "{pages}페이지 → 출력 {sheets}장",
       "readingOrder": "읽기 순서",
       "topToBottom": "↓ 위에서 아래로",
       "leftToRight": "→ 왼쪽에서 오른쪽으로, 그 다음 ↓ 아래로",

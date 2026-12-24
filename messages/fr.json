@@ -986,7 +986,7 @@
       "general": {
         "whatIs": {
           "question": "Qu’est-ce que KixPDF ?",
-          "answer": "KixPDF est une boîte à outils PDF gratuite et respectueuse de la vie privée qui s'exécute entièrement dans votre navigateur. Elle offre plus de {count} outils professionnels pour éditer, convertir, fusionner, diviser et crypter des fichiers PDF sans jamais les télécharger sur un serveur."
+          "answer": "KixPDF est une boîte à outils PDF gratuite et respectueuse de la vie privée qui s'exécute entièrement dans votre navigateur. Elle offre plus de 130 outils professionnels pour éditer, convertir, fusionner, diviser et crypter des fichiers PDF sans jamais les télécharger sur un serveur."
         },
         "isFree": {
           "question": "KixPDF est-il vraiment gratuit ?",
@@ -1552,7 +1552,7 @@
       "borderColor": "Couleur de la bordure",
       "layoutPreview": "Aperçu de la mise en page",
       "gridLayoutInfo": "Grille : {cols} × {rows} ({perSheet} pages par feuille)",
-      "previewInfo": "{pages} pages seront disposées en {sheets} feuille(s) avec {perSheet} pages par feuille.",
+      "previewInfo": "{pages} pages → {sheets} feuille(s) de sortie",
       "readingOrder": "Ordre de lecture",
       "topToBottom": "↓ De haut en bas",
       "leftToRight": "→ De gauche à droite, puis ↓ vers le bas",

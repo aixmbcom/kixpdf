@@ -1552,7 +1552,7 @@
       "borderColor": "Rahmenfarbe",
       "layoutPreview": "Layout-Vorschau",
       "gridLayoutInfo": "Raster: {cols} × {rows} ({perSheet} Seiten pro Blatt)",
-      "previewInfo": "{pages} Seiten werden auf {sheets} Blatt/Blättern mit {perSheet} Seiten pro Blatt angeordnet.",
+      "previewInfo": "{pages} Seiten → {sheets} Ausgabeblatt/-blätter",
       "readingOrder": "Leserichtung",
       "topToBottom": "↓ Von oben nach unten",
       "leftToRight": "→ Von links nach rechts, dann ↓ nach unten",

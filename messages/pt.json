@@ -986,7 +986,7 @@
       "general": {
         "whatIs": {
           "question": "O que é KixPDF?",
-          "answer": "O KixPDF é um conjunto de ferramentas PDF gratuito e focado na privacidade que funciona inteiramente no seu navegador. Ele oferece mais de {count} ferramentas profissionais para editar, converter, mesclar, dividir e criptografar arquivos PDF sem nunca enviá-los para um servidor."
+          "answer": "O KixPDF é um conjunto de ferramentas PDF gratuito e focado na privacidade que funciona inteiramente no seu navegador. Ele oferece mais de 130 ferramentas profissionais para editar, converter, mesclar, dividir e criptografar arquivos PDF sem nunca enviá-los para um servidor."
         },
         "isFree": {
           "question": "O KixPDF é realmente gratuito?",
@@ -1552,7 +1552,7 @@
       "borderColor": "Cor da borda",
       "layoutPreview": "Pré-visualização do layout",
       "gridLayoutInfo": "Grade: {cols} × {rows} ({perSheet} páginas por folha)",
-      "previewInfo": "{pages} páginas serão organizadas em {sheets} folha(s) com {perSheet} páginas por folha.",
+      "previewInfo": "{pages} páginas → {sheets} folha(s) de saída",
       "readingOrder": "Ordem de leitura",
       "topToBottom": "↓ De cima para baixo",
       "leftToRight": "→ Da esquerda para a direita, depois ↓ para baixo",
