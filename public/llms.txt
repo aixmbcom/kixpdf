@@ -145,12 +145,12 @@
 - [ID Photo DIY Print Tiler Online Free](https://pdf.kixtools.com/en/tools/photo-tiling-prepress): Crop and tile passport/ID photos onto standard 5" or 6" photo papers, and stamp precise prepress physical crop
 
 ## Guides
-- [How to Merge PDF Files Without Uploading Them](https://pdf.kixtools.com/en/guides/how-to-merge-pdf-files-without-uploading/): Combine PDFs locally in your browser, no server upload
-- [How to Compress a PDF for Email (Under 25 MB)](https://pdf.kixtools.com/en/guides/how-to-compress-pdf-for-email/): Shrink oversized PDFs for email and upload portals
-- [How to Convert JPG to PDF on Your Phone](https://pdf.kixtools.com/en/guides/how-to-convert-jpg-to-pdf-on-phone/): Turn phone photos of documents into one PDF, no app needed
-- [如何合并 PDF 文件且不上传到服务器](https://pdf.kixtools.com/zh/guides/how-to-merge-pdf-files-without-uploading/): 在浏览器本地合并 PDF，不上传
-- [PDF 太大发不了邮件？压缩到 25MB 以内的方法](https://pdf.kixtools.com/zh/guides/how-to-compress-pdf-for-email/): 本地压缩 PDF，解决邮箱附件超限
-- [手机上如何把 JPG 照片转成 PDF](https://pdf.kixtools.com/zh/guides/how-to-convert-jpg-to-pdf-on-phone/): 手机照片合成 PDF，免装 App
+- [How to Merge PDF Files Online Free — Without Uploading Them](https://pdf.kixtools.com/en/guides/how-to-merge-pdf-files-without-uploading/): Combine PDFs locally in your browser, no server upload
+- [PDF Too Large to Email? Compress It Under 25 MB (Free, No Upload)](https://pdf.kixtools.com/en/guides/how-to-compress-pdf-for-email/): Shrink oversized PDFs for email and upload portals
+- [How to Convert JPG to PDF on Your Phone — Multiple Photos, One PDF, No App](https://pdf.kixtools.com/en/guides/how-to-convert-jpg-to-pdf-on-phone/): Turn phone photos of documents into one PDF, no app needed
+- [PDF合并免费在线教程：多个PDF合并成一个，不上传文件](https://pdf.kixtools.com/zh/guides/how-to-merge-pdf-files-without-uploading/): 在浏览器本地合并 PDF，不上传
+- [PDF太大发不了邮件怎么办？免费压缩到25MB以内（不上传）](https://pdf.kixtools.com/zh/guides/how-to-compress-pdf-for-email/): 本地压缩 PDF，解决邮箱附件超限
+- [手机照片转PDF教程：多张JPG合成一个PDF，不用装App](https://pdf.kixtools.com/zh/guides/how-to-convert-jpg-to-pdf-on-phone/): 手机照片合成 PDF，免装 App
 
 ## Notes
 - All processing is client-side (browser); user files are never uploaded to a server.
