@@ -18,13 +18,16 @@ export async function generateMetadata({
   const { locale } = await params;
   const valid = locales.includes(locale as Locale) ? (locale as Locale) : 'en';
   const isZh = valid === 'zh' || valid === 'zh-TW';
+  const isRo = valid === 'ro';
   return generateBaseMetadata({
     locale: valid,
     path: '/cookies',
-    title: isZh ? 'Cookie 政策' : 'Cookie Policy',
+    title: isZh ? 'Cookie 政策' : isRo ? 'Politica privind cookie-urile' : 'Cookie Policy',
     description: isZh
       ? 'KixPDF Cookie 政策：本站使用哪些本地存储与统计，以及如何控制它们。你的文件始终在浏览器本地处理。'
-      : 'KixPDF cookie policy: what local storage and analytics this site uses, and how to control them. Your files are always processed locally.',
+      : isRo
+        ? 'Politica KixPDF privind cookie-urile: ce stocare locală și ce statistici folosește acest site și cum le poți controla. Fișierele tale sunt întotdeauna procesate local.'
+        : 'KixPDF cookie policy: what local storage and analytics this site uses, and how to control them. Your files are always processed locally.',
   });
 }
 
@@ -73,13 +76,36 @@ const CONTENT = {
       },
     ],
   },
+  ro: {
+    heading: 'Politica privind cookie-urile',
+    updated: 'Ultima actualizare: 2026-12-24',
+    sections: [
+      {
+        heading: 'Ce stocăm pe dispozitivul tău',
+        body: 'KixPDF păstrează în browser o cantitate mică de date de preferințe (stocare locală), cum ar fi limba și tema alese și setările recente ale instrumentelor, pentru ca site-ul să își amintească cum l-ai lăsat. Aceste date rămân pe dispozitivul tău și nu sunt folosite pentru a te identifica.',
+      },
+      {
+        heading: 'Statistici de vizitare',
+        body: 'Folosim Umami, un instrument de analiză axat pe confidențialitate, pentru a număra vizitele și a vedea ce instrumente sunt populare. Nu creează profiluri publicitare și nu te urmărește pe alte site-uri. Documentele tale nu fac niciodată parte din statistici: fișierele sunt procesate local, iar conținutul lor nu este trimis nicăieri.',
+      },
+      {
+        heading: 'Publicitate',
+        body: 'Pe unele pagini pot fi afișate reclame pentru ca instrumentele să rămână gratuite. Partenerii de publicitate își pot seta propriile cookie-uri pentru a măsura performanța reclamelor. Poți bloca sau șterge aceste cookie-uri din setările browserului, fără a afecta instrumentele.',
+      },
+      {
+        heading: 'Controlul tău',
+        body: 'Poți șterge oricând cookie-urile și stocarea locală din setările browserului sau poți folosi modul privat/incognito. Ștergerea datelor site-ului resetează preferințe precum limba și tema, dar toate instrumentele continuă să funcționeze.',
+      },
+    ],
+  },
 } as const;
 
 export default async function CookiesPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
   const isZh = locale === 'zh' || locale === 'zh-TW';
-  const c = isZh ? CONTENT.zh : CONTENT.en;
+  const isRo = locale === 'ro';
+  const c = isZh ? CONTENT.zh : isRo ? CONTENT.ro : CONTENT.en;
   return (
     <div className="min-h-screen flex flex-col bg-[hsl(var(--color-background))]">
       <Header locale={locale as Locale} />
@@ -96,11 +122,11 @@ export default async function CookiesPage({ params }: { params: Promise<{ locale
             ))}
             <p className="leading-relaxed">
               <Link href={`/${locale}/privacy`} className="text-[hsl(var(--color-primary))] hover:underline">
-                {isZh ? '隐私政策' : 'Privacy Policy'}
+                {isZh ? '隐私政策' : isRo ? 'Politica de confidențialitate' : 'Privacy Policy'}
               </Link>
               {' · '}
               <Link href={`/${locale}/terms`} className="text-[hsl(var(--color-primary))] hover:underline">
-                {isZh ? '服务条款' : 'Terms of Service'}
+                {isZh ? '服务条款' : isRo ? 'Termeni și condiții' : 'Terms of Service'}
               </Link>
             </p>
           </div>

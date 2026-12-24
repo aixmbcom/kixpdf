@@ -20,6 +20,7 @@ export { toolContentVn } from './vi';
 export { toolContentPl } from './pl';
 export { toolContentCs } from './cs';
 export { toolContentHi } from './hi';
+export { toolContentRo } from './ro';
 
 import { toolContentEn } from './en';
 import { toolContentJa } from './ja';
@@ -38,6 +39,7 @@ import { toolContentVn } from './vi';
 import { toolContentPl } from './pl';
 import { toolContentCs } from './cs';
 import { toolContentHi } from './hi';
+import { toolContentRo } from './ro';
 import { ToolContent } from '@/types/tool';
 import type { Locale } from '@/lib/i18n/config';
 
@@ -66,7 +68,7 @@ export function getToolContent(locale: Locale, toolId: string): ToolContent | un
     it: toolContentIt,
     id: toolContentId,
     vi: toolContentVn,
-    ro: toolContentEn, // Fallback to English for Romanian tool content for now
+    ro: toolContentRo,
     pl: toolContentPl,
     cs: toolContentCs,
     hi: toolContentHi,

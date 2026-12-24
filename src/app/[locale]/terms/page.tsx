@@ -18,13 +18,16 @@ export async function generateMetadata({
   const { locale } = await params;
   const valid = locales.includes(locale as Locale) ? (locale as Locale) : 'en';
   const isZh = valid === 'zh' || valid === 'zh-TW';
+  const isRo = valid === 'ro';
   return generateBaseMetadata({
     locale: valid,
     path: '/terms',
-    title: isZh ? '服务条款' : 'Terms of Service',
+    title: isZh ? '服务条款' : isRo ? 'Termeni și condiții' : 'Terms of Service',
     description: isZh
       ? 'KixPDF 服务条款：免费在线 PDF 工具的使用规则。文件在浏览器本地处理，不上传服务器。'
-      : 'KixPDF terms of service: rules for using the free online PDF tools. Files are processed locally in your browser and never uploaded.',
+      : isRo
+        ? 'Termenii și condițiile KixPDF: regulile de utilizare a instrumentelor PDF gratuite online. Fișierele sunt procesate local, în browserul tău, și nu sunt încărcate pe server.'
+        : 'KixPDF terms of service: rules for using the free online PDF tools. Files are processed locally in your browser and never uploaded.',
   });
 }
 
@@ -89,13 +92,44 @@ const CONTENT = {
       },
     ],
   },
+  ro: {
+    heading: 'Termeni și condiții',
+    updated: 'Ultima actualizare: 2026-12-24',
+    sections: [
+      {
+        heading: 'Serviciul',
+        body: 'KixPDF (pdf.kixtools.com) oferă instrumente PDF gratuite care rulează integral în browserul tău. Fișierele pe care le deschizi cu aceste instrumente sunt procesate pe dispozitivul tău și nu sunt încărcate pe serverele noastre. Nu este necesar un cont.',
+      },
+      {
+        heading: 'Fișierele și responsabilitățile tale',
+        body: 'Îți păstrezi toate drepturile asupra fișierelor pe care le procesezi. Ești responsabil să ai dreptul de a folosi și modifica documentele pe care le deschizi și să îți păstrezi propriile copii de siguranță: deoarece procesarea este locală, nu îți putem recupera un fișier pierdut de pe dispozitiv.',
+      },
+      {
+        heading: 'Utilizare acceptabilă',
+        body: 'Nu folosi instrumentele pentru a procesa materiale pe care nu ai dreptul să le prelucrezi, pentru a crea documente false sau pentru a perturba funcționarea site-ului. Putem limita accesul care abuzează de serviciu sau încearcă să îl perturbe pentru alți utilizatori.',
+      },
+      {
+        heading: 'Fără garanție',
+        body: 'Instrumentele sunt oferite gratuit, „ca atare”, fără garanții de niciun fel. Verifică întotdeauna rezultatul înainte de a te baza pe el — mai ales pentru documente juridice, financiare sau oficiale — și păstrează fișierul original.',
+      },
+      {
+        heading: 'Limitarea răspunderii',
+        body: 'În măsura maximă permisă de lege, KixPDF și operatorul său nu răspund pentru pierderile sau daunele rezultate din utilizarea instrumentelor sau din încrederea acordată rezultatelor acestora.',
+      },
+      {
+        heading: 'Modificări și contact',
+        body: 'Acești termeni pot fi actualizați pe măsură ce instrumentele evoluează; data de mai sus arată cea mai recentă revizuire. Întrebările despre acești termeni pot fi trimise prin pagina de contact.',
+      },
+    ],
+  },
 } as const;
 
 export default async function TermsPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
   const isZh = locale === 'zh' || locale === 'zh-TW';
-  const c = isZh ? CONTENT.zh : CONTENT.en;
+  const isRo = locale === 'ro';
+  const c = isZh ? CONTENT.zh : isRo ? CONTENT.ro : CONTENT.en;
   return (
     <div className="min-h-screen flex flex-col bg-[hsl(var(--color-background))]">
       <Header locale={locale as Locale} />
@@ -112,11 +146,11 @@ export default async function TermsPage({ params }: { params: Promise<{ locale: 
             ))}
             <p className="leading-relaxed">
               <Link href={`/${locale}/privacy`} className="text-[hsl(var(--color-primary))] hover:underline">
-                {isZh ? '隐私政策' : 'Privacy Policy'}
+                {isZh ? '隐私政策' : isRo ? 'Politica de confidențialitate' : 'Privacy Policy'}
               </Link>
               {' · '}
               <Link href={`/${locale}/contact`} className="text-[hsl(var(--color-primary))] hover:underline">
-                {isZh ? '联系我们' : 'Contact'}
+                {isZh ? '联系我们' : isRo ? 'Contact' : 'Contact'}
               </Link>
             </p>
           </div>

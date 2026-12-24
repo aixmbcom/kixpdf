@@ -1,24 +1,24 @@
 {
   "metadata": {
     "home": {
-      "title": "KixPDF - Instrumente PDF Profesionale",
-      "description": "Gratuit, Privat și Bazat pe Browser. Combină, editează și modifică fișiere PDF online fără a le încărca pe servere."
+      "title": "Instrumente PDF gratuite online — îmbinare, comprimare, conversie PDF",
+      "description": "Îmbină, separă, comprimă, convertește și editează fișiere PDF gratuit, online. Peste 130 de instrumente rulează în browserul tău — fără încărcare, fără cont, fișierele rămân private."
     },
     "tools": {
-      "title": "Toate Instrumentele PDF",
-      "description": "Răsfoiește peste 67 de instrumente PDF profesionale. Combină, divizează, comprimă, convertește, editează și securizează fișierele PDF gratuit."
+      "title": "Toate instrumentele PDF gratuite online (130+)",
+      "description": "Răsfoiește peste 130 de instrumente PDF gratuite: îmbinare, separare, comprimare, conversie, editare, semnare și securizare PDF online. Fără încărcare — totul rulează în browserul tău."
     },
     "about": {
       "title": "Despre",
-      "description": "Află mai multe despre KixPDF - setul tău de instrumente PDF gratuit, privat și puternic. Toată procesarea are loc în browser-ul tău."
+      "description": "Despre KixPDF — peste 130 de instrumente PDF gratuite care rulează integral în browserul tău. Fără încărcare, fără cont, fișierele nu îți părăsesc niciodată dispozitivul."
     },
     "faq": {
-      "title": "Întrebări Frecvente",
-      "description": "Găsește răspunsuri la întrebări comune despre KixPDF. Învață cum să folosești eficient instrumentele noastre PDF."
+      "title": "Întrebări frecvente",
+      "description": "Întrebări frecvente KixPDF: cum funcționează instrumentele PDF gratuite în browser, confidențialitate, limite de fișiere și formate acceptate."
     },
     "privacy": {
-      "title": "Politica de Confidențialitate",
-      "description": "Politica de confidențialitate KixPDF. Fișierele tale nu părăsesc niciodată dispozitivul - toată procesarea are loc local în browser."
+      "title": "Politica de confidențialitate",
+      "description": "Politica de confidențialitate KixPDF: fișierele sunt procesate local, în browserul tău, și nu sunt încărcate niciodată pe un server."
     },
     "contact": {
       "title": "Contactează-ne",
@@ -26,10 +26,10 @@
     },
     "keywords": {
       "pdfTools": "instrumente PDF",
-      "mergePdf": "combină PDF",
-      "splitPdf": "divizează PDF",
-      "compressPdf": "comprimă PDF",
-      "convertPdf": "convertește PDF",
+      "mergePdf": "îmbinare PDF",
+      "splitPdf": "separare PDF",
+      "compressPdf": "comprimare PDF",
+      "convertPdf": "convertire PDF",
       "freePdfTools": "instrumente PDF gratuite",
       "onlinePdfEditor": "editor PDF online"
     }
@@ -686,7 +686,21 @@
       "successTitle": "Recunoașterea OCR s-a finalizat!",
       "successSearchablePdf": "PDF căutabil generat! Foile scanate sunt suprapuse cu text interactiv. Evidențiați și căutați liber.",
       "successText": "Structurile de text simplu au fost extrase cu succes. Previzoalizarea textului este afișată mai jos.",
-      "previewTitle": "Previzualizare flux de text extras"
+      "previewTitle": "Previzualizare flux de text extras",
+      "formatMarkdown": "Markdown structurat (.md)",
+      "formatJson": "JSON structurat (.json)",
+      "enhanceContrast": "Îmbunătățire inteligentă a calității imaginii",
+      "enhanceContrastDesc": "Îmbunătățește automat contrastul și accentuează contururile pentru cerneala ștearsă și scanările întunecate",
+      "copyText": "Copiază textul recunoscut",
+      "copied": "Copiat în clipboard!",
+      "openInEditor": "Editează în editorul PDF",
+      "openInEditorDesc": "Editează direct textul și aspectul în editorul KixPDF, fără descărcare",
+      "statsPages": "Pagini",
+      "statsWords": "Cuvinte",
+      "statsChars": "Caractere",
+      "statsConfidence": "Încredere medie",
+      "tabText": "Previzualizare text",
+      "tabJson": "Structură JSON"
     },
     "overlayPdf": {
       "uploadBaseLabel": "1. Încărcați documentul de bază (PDF de bază)",
@@ -1014,7 +1028,7 @@
       "features": {
         "operations": {
           "question": "Ce operațiuni PDF pot efectua?",
-          "answer": "KixPDF oferă peste 67 de instrumente, inclusiv: îmbinare, divizare, compresie, conversie (în/din imagini, text, JSON), editare, adnotare, semnare, adăugare filigran, criptare/decriptare, OCR și multe altele."
+          "answer": "KixPDF oferă peste 130 de instrumente, inclusiv: îmbinare, divizare, compresie, conversie (în/din imagini, text, JSON), editare, adnotare, semnare, adăugare filigran, criptare/decriptare, OCR și multe altele."
         },
         "merge": {
           "question": "Pot îmbina mai multe fișiere PDF?",
@@ -1229,7 +1243,7 @@
       },
       "powerful": {
         "title": "Instrumente Puternice",
-        "description": "Peste 67 de instrumente PDF profesionale pentru toate nevoile tale."
+        "description": "Peste 130 de instrumente PDF profesionale pentru toate nevoile tale."
       }
     },
     "popularTools": {
@@ -1269,7 +1283,7 @@
   "workflow": {
     "title": "Constructor de Fluxuri de Lucru PDF",
     "subtitle": "Creează fluxuri personalizate de procesare PDF prin conectarea instrumentelor",
-    "metaTitle": "PDF Workflow Builder - KixPDF",
+    "metaTitle": "Constructor de fluxuri de lucru PDF - KixPDF",
     "metaDescription": "Creează fluxuri personalizate de procesare PDF conectând vizual instrumentele. Construiește, salvează și reutilizează fluxurile tale de lucru.",
     "toolbox": "Cutie de Instrumente",
     "dragToAdd": "Trage instrumentele pentru a le adăuga în fluxul de lucru",
@@ -1339,7 +1353,7 @@
     "connections": "conexiuni",
     "history": "Istorie",
     "executionHistory": "Istoricul execuției",
-    "totalExecutions": "Total Runs",
+    "totalExecutions": "Total rulări",
     "successRate": "Rata de succes",
     "avgDuration": "Durata medie",
     "noHistory": "Încă nu există istoric de execuție",
@@ -1378,7 +1392,7 @@
         "description": "Comprimați și linializați PDF-ul pentru vizualizare rapidă pe web"
       },
       "splitAndWatermark": {
-        "name": "Split & Watermark",
+        "name": "Divizare și filigran",
         "description": "Împărțiți PDF-ul în pagini și adăugați filigran la fiecare"
       },
       "officeToMergedPdf": {
@@ -1458,7 +1472,12 @@
     "conditionGateway": "Ramură condițională",
     "downloadPdf": "Descărcare PDF",
     "outputCategory": "Ieșire și Export",
-    "filenameLabel": "Nume fișier de ieșire"
+    "filenameLabel": "Nume fișier de ieșire",
+    "addToWorkflowHint": "Trage sau dă dublu clic pentru a adăuga în fluxul de lucru",
+    "inputCategory": "Surse de intrare",
+    "pdfInput": "Intrare PDF",
+    "imageInput": "Intrare imagine",
+    "fileInput": "Intrare fișier"
   },
   "tools": {
     "search": {
@@ -1621,7 +1640,9 @@
       "pageRange": "Interval Pagini",
       "pageRangePlaceholder": "ex: 1-5, 8, 10-12",
       "extractButton": "Extrageți paginile",
-      "successMessage": "Paginile au fost extrase cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "Paginile au fost extrase cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul.",
+      "selectOdd": "Impare",
+      "selectEven": "Pare"
     },
     "posterizePdf": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -1681,7 +1702,29 @@
       "errorParse": "Eroare la analizarea certificatului",
       "errorPEM": "Eroare la citirea fișierului PEM.",
       "errorType": "Vă rugăm să selectați un fișier .pfx, .p12 sau .pem.",
-      "errorImgType": "Vă rugăm să selectați o imagine PNG sau JPEG."
+      "errorImgType": "Vă rugăm să selectați o imagine PNG sau JPEG.",
+      "modeFile": "Fișier certificat",
+      "modeRemote": "Serviciu de semnare la distanță",
+      "remoteServiceUrlLabel": "URL-ul serviciului de semnare",
+      "remoteServiceUrlHint": "Adresa API CSC de la furnizorul tău de servicii de încredere. Funcționează orice furnizor care implementează API-ul Cloud Signature Consortium (v1 sau v2), dacă permite cereri de pe acest site.",
+      "remoteConnectButton": "Conectare",
+      "remoteUsernameLabel": "Nume de utilizator",
+      "remotePasswordLabel": "Parolă",
+      "remoteSignInButton": "Autentificare",
+      "remoteClientIdLabel": "ID client OAuth",
+      "remoteOAuthButton": "Autentifică-te cu furnizorul",
+      "remoteRedirectHint": "Înregistrează acest URI de redirecționare la furnizorul tău:",
+      "remoteCredentialLabel": "Certificat de semnare",
+      "remotePinLabel": "PIN",
+      "remoteOtpLabel": "Cod de unică folosință",
+      "remoteOptional": "opțional",
+      "remoteSendOtp": "Trimite codul",
+      "remoteResendOtp": "Retrimite codul",
+      "remoteOAuthCredentialHint": "Vei confirma semnătura pe pagina furnizorului când apeși Semnează PDF.",
+      "remoteImplicitHint": "Furnizorul confirmă semnătura pe partea sa (de exemplu în aplicația sa mobilă).",
+      "remotePrivacyNote": "PDF-ul tău rămâne în browser. Doar un hash de 32 de octeți al datelor de semnare este trimis serviciului de semnare.",
+      "remoteNoCredentials": "Nu s-au găsit certificate de semnare pentru acest cont.",
+      "remoteSigningProgress": "Se așteaptă serviciul de semnare..."
     },
     "validateSign": {
       "uploadLabel": "Încărcați PDF semnat",
@@ -1787,7 +1830,12 @@
       "saveButton": "Salvați metadatele",
       "editAnother": "Editați un alt PDF",
       "modificationNote": "Data modificării va fi actualizată automat când salvați.",
-      "successMessage": "Metadatele au fost actualizate cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul."
+      "successMessage": "Metadatele au fost actualizate cu succes! Faceți clic pe butonul de descărcare pentru a salva fișierul.",
+      "datesSection": "Datele documentului",
+      "creationDate": "Data creării",
+      "creationDateHelp": "Data la care documentul a fost creat inițial.",
+      "modificationDate": "Data modificării",
+      "modificationDateHelp": "Lasă gol pentru a seta automat data/ora curentă la salvare."
     },
     "editPdf": {
       "uploadLabel": "Încărcați PDF pentru editare",
@@ -1820,7 +1868,15 @@
         "fontSize": "Dimensiune font",
         "inkColor": "Culoare cerneală",
         "inkThickness": "Grosime cerneală"
-      }
+      },
+      "textHistory": "Istoricul modificărilor de text",
+      "textUndo": "Anulează textul",
+      "textRedo": "Refă textul",
+      "textUndoApplied": "Ultima modificare de text a fost anulată.",
+      "textRedoApplied": "Modificarea de text a fost refăcută.",
+      "overflowAppliedWarning": "Textul de înlocuire depășește zona inițială. Verifică vizual rezultatul înainte de export.",
+      "fallbackFontWarning": "Fontul original nu a putut fi refolosit și s-a folosit unul de rezervă. Verifică caracterele și spațierea.",
+      "signatureInvalidatedWarning": "Acest PDF conținea semnături digitale. Editarea conținutului invalidează semnăturile existente."
     },
     "imageToPdf": {
       "uploadLabel": "Încărcați imagini",
@@ -2517,7 +2573,14 @@
       "bold": "Aldin",
       "italic": "Cursiv",
       "boldItalic": "Aldin și Cursiv",
-      "setToCurrentPage": "Setează la pagina curentă"
+      "setToCurrentPage": "Setează la pagina curentă",
+      "removeAll": "Elimină tot",
+      "removeAllConfirm": "Elimini toate semnele de carte? Poți salva în continuare pentru a descărca un PDF fără semne de carte.",
+      "removedAllHint": "Toate semnele de carte au fost eliminate. Salvează pentru a descărca un PDF fără semne de carte.",
+      "removeSelected": "Elimină selectatele ({count})",
+      "removeSelectedConfirm": "Elimini {count, plural, one {# semn de carte selectat} other {# semne de carte selectate}}? Și semnele de carte subordonate vor fi eliminate.",
+      "selectForRemoval": "Selectează „{title}”",
+      "selectHint": "Bifează căsuțele pentru a elimina mai multe semne de carte deodată. Shift+clic selectează un interval."
     },
     "pageNumbers": {
       "uploadLabel": "Încărcați fișierul PDF",
@@ -2608,13 +2671,13 @@
       "previewTitle": "Previzualizare",
       "previewNote": "Se afișează doar prima pagină pentru o performanță mai bună",
       "previewGenerating": "Se generează previzualizarea...",
-      "flattenTitle": "Flatten Watermark",
-      "flattenDescription": "Rasterize pages into tamper-resistant images so watermarks cannot be removed or extracted",
-      "dragHint": "Drag watermark directly on preview or drag corners to resize",
-      "posTop": "Top",
-      "posBottom": "Bottom",
-      "posLeft": "Left",
-      "posRight": "Right",
+      "flattenTitle": "Aplatizare filigran",
+      "flattenDescription": "Transformă paginile în imagini rezistente la modificare, astfel încât filigranele să nu poată fi eliminate sau extrase",
+      "dragHint": "Trage filigranul direct pe previzualizare sau trage colțurile pentru redimensionare",
+      "posTop": "Sus",
+      "posBottom": "Jos",
+      "posLeft": "Stânga",
+      "posRight": "Dreapta",
       "scale": "Image Scale",
       "page": "Page",
       "of": "of",

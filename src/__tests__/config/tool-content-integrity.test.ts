@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { getAllTools } from '@/config/tools';
-import { getToolContent, toolContentEn, toolContentPl, toolContentCs, toolContentHi } from '@/config/tool-content';
+import { getToolContent, toolContentEn, toolContentPl, toolContentCs, toolContentHi, toolContentRo } from '@/config/tool-content';
 
 describe('tool content integrity', () => {
   it('provides fallback content for every configured tool to avoid 404 pages', () => {
@@ -63,6 +63,25 @@ describe('tool content integrity', () => {
     expect(getToolContent('hi', 'merge-pdf')?.title).toBe('PDF मर्ज करें');
     expect(getToolContent('hi', 'split-pdf')?.title).toBe('PDF विभाजित करें');
     expect(getToolContent('hi', 'compress-pdf')?.title).toBe('PDF कंप्रेस करें');
+  });
+
+
+  it('provides complete Romanian tool content without English fallback', () => {
+    const englishToolIds = Object.keys(toolContentEn);
+    const configuredToolIds = getAllTools().map((tool) => tool.id);
+    const missingTools = englishToolIds.filter((toolId) => !toolContentRo[toolId]);
+    const missingConfiguredTools = configuredToolIds.filter((toolId) => !toolContentRo[toolId]);
+    const fallbackTools = englishToolIds.filter(
+      (toolId) => getToolContent('ro', toolId) !== toolContentRo[toolId]
+    );
+
+    expect(missingTools).toEqual([]);
+    expect(missingConfiguredTools).toEqual([]);
+    expect(Object.keys(toolContentRo).sort()).toEqual(englishToolIds.sort());
+    expect(fallbackTools).toEqual([]);
+    expect(getToolContent('ro', 'merge-pdf')?.title).toContain('Îmbinare PDF');
+    expect(getToolContent('ro', 'compress-pdf')?.title).toContain('Comprimare PDF');
+    expect(getToolContent('ro', 'pdf-to-docx')?.title).toContain('PDF în Word');
   });
 
   it('keeps Chinese tool titles localized instead of falling back to English slugs', () => {
