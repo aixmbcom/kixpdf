@@ -1,0 +1,59 @@
+name: Deploy KixPDF to Baota (existing pdf.kixtools.com site)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: kixpdf-baota-deploy
+  cancel-in-progress: false
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Verify build output before touching the live site
+        run: |
+          test -f out/index.html
+          test -f out/en/guides/index.html
+          test -f out/zh/guides/index.html
+          test -f out/sitemap.xml
+          echo "sitemap URLs: $(grep -c '<loc>' out/sitemap.xml)"
+          cp .htaccess out/.htaccess
+          du -sh out
+      - name: Install deploy key
+        env:
+          SSH_KEY: ${{ secrets.BAOTA_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.BAOTA_KNOWN_HOSTS }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 644 ~/.ssh/known_hosts
+      - name: Rsync to existing Baota site directory
+        env:
+          HOST: ${{ secrets.BAOTA_HOST }}
+          PORT: ${{ secrets.BAOTA_PORT }}
+          USER_NAME: ${{ secrets.BAOTA_USER }}
+          SITE_DIR: ${{ secrets.BAOTA_SITE_DIR }}
+        run: |
+          rsync -az --delete --human-readable --stats \
+            --chmod=D755,F644 \
+            --exclude '.user.ini' \
+            --exclude '.well-known/' \
+            -e "ssh -p $PORT -i ~/.ssh/id_ed25519 -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes" \
+            out/ "$USER_NAME@$HOST:$SITE_DIR/"
+      - name: Smoke check live site
+        run: |
+          curl -fsSI https://pdf.kixtools.com/en/guides/ | head -n 1
+          curl -fsSI https://pdf.kixtools.com/zh/guides/ | head -n 1
+          curl -fsS https://pdf.kixtools.com/sitemap.xml | grep -c '<loc>'
