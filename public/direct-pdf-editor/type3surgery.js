@@ -277,6 +277,15 @@ function pageT3Fonts(op, pgBody) {
 export async function protectType3Text(bytes) {
   if (!probePdfBytes(bytes).type3) return null;
   const src = latin(bytes);
+  // Skia (Chrome/Edge print-to-PDF) Type3 text must NOT be lifted into
+  // Form XObjects: the engine then drops those forms on GenerateContent,
+  // so exporting after an edit produced a near-blank page (only the
+  // edited paragraph survived). The engine edits Skia Type3 text fine
+  // in place, so leave those documents untouched.
+  if (/\/Producer\s*\(Skia\/PDF/.test(src)) return null;
+  // Producer may hide in an object stream; Skia also emits one Type3
+  // font per glyph run, so a large Type3 count is the same signature.
+  if ((src.match(/\/Subtype\s*\/Type3\b/g) || []).length >= 20) return null;
   if (!/\/Subtype\s*\/Type3\b/.test(src)) return null;
   const op = await withObjStm(bytes, src, parsePdf(src));
   if (!op) return null;
