@@ -114,3 +114,7 @@
 /pdfjs-viewer/*.mjs
   Cache-Control: public, max-age=31536000, immutable
   Content-Type: application/javascript
+
+# Direct PDF editor - unhashed files, always revalidate
+/direct-pdf-editor/*
+  Cache-Control: public, max-age=0, must-revalidate

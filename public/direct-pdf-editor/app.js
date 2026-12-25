@@ -13,14 +13,14 @@ window.addEventListener('unhandledrejection', (e) => {
     'UNHANDLED: ' +
     ((e.reason && (e.reason.stack || e.reason.message)) || e.reason);
 });
-import { PdfEngine, OBJ } from './core.js';
-import { applyTagSurgery } from './tagsurgery.js';
-import { pageHasPatternFill, protectPatternArtwork } from './shadingsurgery.js';
+import { PdfEngine, OBJ } from './core.js?v=20261225c';
+import { applyTagSurgery } from './tagsurgery.js?v=20261225c';
+import { pageHasPatternFill, protectPatternArtwork } from './shadingsurgery.js?v=20261225c';
 import {
   protectType3Text,
   protectFragileText,
   consolidateContentArrays,
-} from './type3surgery.js';
+} from './type3surgery.js?v=20261225c';
 
 const $ = (id) => document.getElementById(id);
 const state = {
