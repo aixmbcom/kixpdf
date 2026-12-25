@@ -253,7 +253,7 @@ export class CompressPDFProcessor extends BasePDFProcessor {
   ): Promise<{ pdfBytes: ArrayBuffer; compressedSize: number }> {
     return new Promise((resolve, reject) => {
       try {
-        this.worker = new Worker(resolvePublicAssetPath('/workers/compress.worker.js'));
+        this.worker = new Worker(resolvePublicAssetPath('/workers/compress.worker.js?v=20261225d'));
 
         this.worker.onmessage = (e: MessageEvent<WorkerMessage>) => {
           const data = e.data;

@@ -20,13 +20,13 @@
 /*.html
   Cache-Control: public, max-age=0, must-revalidate
 
-# JavaScript files - immutable cache (hashed filenames)
+# JavaScript files - non-hashed public scripts must revalidate
 /*.js
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=0, must-revalidate
 
-# CSS files - immutable cache (hashed filenames)
+# CSS files - non-hashed public styles must revalidate
 /*.css
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=0, must-revalidate
 
 # Images - long cache
 /*.png
@@ -68,10 +68,10 @@
 
 # PDF.js and worker files
 /workers/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=0, must-revalidate
 
 /pdfjs-viewer/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=0, must-revalidate
 
 # JSON files (translations, etc.)
 /*.json
@@ -107,14 +107,31 @@
 
 # MJS files (ES Modules) - must have correct MIME type
 /*.mjs
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=0, must-revalidate
   Content-Type: application/javascript
 
 # PDF.js viewer MJS files
 /pdfjs-viewer/*.mjs
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=0, must-revalidate
   Content-Type: application/javascript
 
 # Direct PDF editor - unhashed files, always revalidate
 /direct-pdf-editor/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Next.js hashed build assets - immutable cache
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Non-hashed editor/viewer/wasm glue - revalidate
+/direct-pdf-editor/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/pdfjs-annotation-viewer/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/libreoffice-wasm/*.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/pymupdf-wasm/*
   Cache-Control: public, max-age=0, must-revalidate

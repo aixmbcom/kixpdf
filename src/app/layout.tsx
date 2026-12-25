@@ -66,7 +66,7 @@ export default function RootLayout({
           }}
         />
         <script
-          src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/coi-serviceworker.js`}
+          src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/coi-serviceworker.js?v=20261225d`}
           data-coi="true"
           async
         />

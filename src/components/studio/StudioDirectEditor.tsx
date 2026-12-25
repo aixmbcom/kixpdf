@@ -52,7 +52,7 @@ export function StudioDirectEditor({ file, name, locale, onSave, onClose }: Stud
     <div role="dialog" aria-modal="true" aria-label="Direct PDF editor" className="fixed inset-0 z-[100] bg-background">
       {error && <div role="alert" className="absolute z-10 m-4 rounded bg-red-100 p-3 text-red-900">{error} <button onClick={onClose}>Close</button></div>}
       {!ready && !error && <div className="absolute inset-0 grid place-items-center pointer-events-none">Loading editor…</div>}
-      <iframe ref={iframeRef} title="Direct PDF editor" className="h-full w-full border-0" src={withBasePath(`/direct-pdf-editor/index.html?v=20261225c&host=studio&lang=${encodeURIComponent(locale)}`)} />
+      <iframe ref={iframeRef} title="Direct PDF editor" className="h-full w-full border-0" src={withBasePath(`/direct-pdf-editor/index.html?v=20261225d&host=studio&lang=${encodeURIComponent(locale)}`)} />
     </div>
   );
 }

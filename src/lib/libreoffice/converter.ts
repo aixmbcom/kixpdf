@@ -32,7 +32,7 @@ import { withBasePath } from '../utils/path';
 import { isTauri } from '../tauri-bridge';
 
 const LIBREOFFICE_PATH = withBasePath('/libreoffice-wasm/');
-const ASSET_VERSION = '20240212-4';
+const ASSET_VERSION = '20261225d';
 // Request uncompressed names. In production, nginx gzip_static serves the .gz variant
 // with correct Content-Encoding and MIME headers (required for WebAssembly streaming).
 const SOFFICE_WASM_FILE = 'soffice.wasm.bin';

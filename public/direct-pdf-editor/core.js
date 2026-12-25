@@ -1,11 +1,11 @@
-import { createEngineModule, ENGINE_BUILD } from './engine-loader.js?v=20261225c';
+import { createEngineModule, ENGINE_BUILD } from './engine-loader.js?v=20261225d';
 
 export const EC_BUILD = ENGINE_BUILD;
 const createEditCore = createEngineModule;
 const devBust = '';
 
-import { applyType3LeftoverSurgery } from './type3surgery.js?v=20261225c';
-import { probePdfBytes } from './shadingsurgery.js?v=20261225c';
+import { applyType3LeftoverSurgery } from './type3surgery.js?v=20261225d';
+import { probePdfBytes } from './shadingsurgery.js?v=20261225d';
 
 const RUN_SIZE = 60;
 const FMT_SIZE = 36;
@@ -2003,7 +2003,7 @@ export class PdfEngine {
     )
       return this.save(opts);
     try {
-      const { applyPlan } = await import('./streamsplice.js?v=20261225c');
+      const { applyPlan } = await import('./streamsplice.js?v=20261225d');
       const writeCount = this._splicePlans.filter(
         (e) => e.plan?.kind === 'write'
       ).length;

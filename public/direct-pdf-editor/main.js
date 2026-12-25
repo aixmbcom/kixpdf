@@ -1,6 +1,6 @@
 // Direct PDF Editor Controller
-import * as appModule from './app.js?v=20261225c';
-import { setupFormatDock, setupFindSheet } from './dock.js?v=20261225c';
+import * as appModule from './app.js?v=20261225d';
+import { setupFormatDock, setupFindSheet } from './dock.js?v=20261225d';
 window.appModule = appModule;
 
 // URL params and locale setup
