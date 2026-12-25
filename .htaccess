@@ -3,6 +3,10 @@
 # Enable rewrite engine
 RewriteEngine On
 
+# Canonical homepage is /en/ (sitemap and internal links all point there).
+# Root 301s to /en/, preserving query string. Other locales unaffected.
+RewriteRule ^$ /en/ [R=301,L,QSA]
+
 # Handle trailing slash routing (matches Next.js trailingSlash: true config)
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteCond %{REQUEST_URI} !/$

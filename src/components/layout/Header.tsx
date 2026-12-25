@@ -9,8 +9,43 @@ import { type Locale } from '@/lib/i18n/config';
 import { Button } from '@/components/ui/Button';
 import { RecentFilesDropdown } from '@/components/common/RecentFilesDropdown';
 import { searchTools, SearchResult } from '@/lib/utils/search';
-import { getToolContent } from '@/config/tool-content';
 import { getAllTools } from '@/config/tools';
+
+// Tool search titles/descriptions per locale, loaded lazily when search
+// opens. Statically importing all 18 locales put ~5.7MB of copy into
+// every page's initial JS; now only the current locale (+ English
+// fallback) loads, and only on demand.
+const toolContentLoaders: Record<string, () => Promise<Record<string, unknown>>> = {
+  en: () => import('@/config/tool-content/en'),
+  ja: () => import('@/config/tool-content/ja'),
+  ko: () => import('@/config/tool-content/ko'),
+  es: () => import('@/config/tool-content/es'),
+  fr: () => import('@/config/tool-content/fr'),
+  de: () => import('@/config/tool-content/de'),
+  zh: () => import('@/config/tool-content/zh'),
+  'zh-TW': () => import('@/config/tool-content/zh-TW'),
+  pt: () => import('@/config/tool-content/pt'),
+  ar: () => import('@/config/tool-content/ar'),
+  he: () => import('@/config/tool-content/he'),
+  it: () => import('@/config/tool-content/it'),
+  id: () => import('@/config/tool-content/id'),
+  vi: () => import('@/config/tool-content/vi'),
+  ro: () => import('@/config/tool-content/ro'),
+  pl: () => import('@/config/tool-content/pl'),
+  cs: () => import('@/config/tool-content/cs'),
+  hi: () => import('@/config/tool-content/hi'),
+};
+
+type ToolContentMap = Record<string, { title: string; metaDescription: string }>;
+
+async function loadToolContent(locale: string): Promise<ToolContentMap> {
+  const pick = (mod: Record<string, unknown>): ToolContentMap =>
+    (Object.values(mod).find((v) => v && typeof v === 'object') as ToolContentMap) || {};
+  const en = pick(await toolContentLoaders.en());
+  if (locale === 'en' || !toolContentLoaders[locale]) return en;
+  const local = pick(await toolContentLoaders[locale]());
+  return { ...en, ...local };
+}
 import { ThemeToggle } from '@/components/ui/ThemeToggle';
 import { chromeLabels } from './labels';
 
@@ -32,23 +67,35 @@ export const Header: React.FC<HeaderProps> = ({ locale, showSearch = true }) => 
   const searchInputRef = useRef<HTMLInputElement>(null);
   const searchContainerRef = useRef<HTMLDivElement>(null);
 
-  // Load localized tool content on mount
+  // Load localized tool content lazily, first time search opens
+  const contentLoadedFor = useRef<string | null>(null);
   useEffect(() => {
-    const allTools = getAllTools();
-    const contentMap: Record<string, { title: string; description: string }> = {};
-
-    allTools.forEach(tool => {
-      const content = getToolContent(locale, tool.id);
-      if (content) {
-        contentMap[tool.id] = {
-          title: content.title,
-          description: content.metaDescription
-        };
-      }
-    });
-
-    setLocalizedTools(contentMap);
-  }, [locale]);
+    if (!isSearchOpen || contentLoadedFor.current === locale) return;
+    contentLoadedFor.current = locale;
+    let cancelled = false;
+    loadToolContent(locale)
+      .then((content) => {
+        if (cancelled) return;
+        const contentMap: Record<string, { title: string; description: string }> = {};
+        getAllTools().forEach((tool) => {
+          const entry = content[tool.id];
+          if (entry) {
+            contentMap[tool.id] = {
+              title: entry.title,
+              description: entry.metaDescription,
+            };
+          }
+        });
+        setLocalizedTools(contentMap);
+      })
+      .catch(() => {
+        // Search still works with tool ids/features as fallback labels
+        contentLoadedFor.current = null;
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [isSearchOpen, locale]);
 
   // Handle scroll effect
   useEffect(() => {
