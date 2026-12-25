@@ -15,8 +15,8 @@ import { BasePDFProcessor } from '../processor';
 
 /** Maximum file size: 50 MB */
 const MAX_FILE_SIZE = 50 * 1024 * 1024;
-/** Conversion timeout: 5 minutes */
-const CONVERT_TIMEOUT_MS = 5 * 60 * 1000;
+/** Conversion timeout: 10 minutes (first load downloads the LibreOffice engine) */
+const CONVERT_TIMEOUT_MS = 10 * 60 * 1000;
 
 import {
     getSharedLibreOfficeConverter,
