@@ -148,9 +148,11 @@
 - [How to Merge PDF Files Online Free — Without Uploading Them](https://pdf.kixtools.com/en/guides/how-to-merge-pdf-files-without-uploading/): Combine PDFs locally in your browser, no server upload
 - [PDF Too Large to Email? Compress It Under 25 MB (Free, No Upload)](https://pdf.kixtools.com/en/guides/how-to-compress-pdf-for-email/): Shrink oversized PDFs for email and upload portals
 - [How to Convert JPG to PDF on Your Phone — Multiple Photos, One PDF, No App](https://pdf.kixtools.com/en/guides/how-to-convert-jpg-to-pdf-on-phone/): Turn phone photos of documents into one PDF, no app needed
+- [Extract Pages from a PDF: Send Only the Pages They Asked For (Free, No Upload)](https://pdf.kixtools.com/en/guides/how-to-extract-pages-from-pdf/): Pull specific pages like 1, 3, 5-7 into one new PDF without uploading the document
 - [PDF合并免费在线教程：多个PDF合并成一个，不上传文件](https://pdf.kixtools.com/zh/guides/how-to-merge-pdf-files-without-uploading/): 在浏览器本地合并 PDF，不上传
 - [PDF太大发不了邮件怎么办？免费压缩到25MB以内（不上传）](https://pdf.kixtools.com/zh/guides/how-to-compress-pdf-for-email/): 本地压缩 PDF，解决邮箱附件超限
 - [手机照片转PDF教程：多张JPG合成一个PDF，不用装App](https://pdf.kixtools.com/zh/guides/how-to-convert-jpg-to-pdf-on-phone/): 手机照片合成 PDF，免装 App
+- [PDF只发其中几页怎么办？提取页面免费教程（不上传）](https://pdf.kixtools.com/zh/guides/how-to-extract-pages-from-pdf/): 只提取需要的几页合成新 PDF，不整份发送合同流水
 
 ## Notes
 - All processing is client-side (browser); user files are never uploaded to a server.

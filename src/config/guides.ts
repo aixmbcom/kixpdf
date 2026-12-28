@@ -632,6 +632,218 @@ export const guides: Guide[] = [
       },
     },
   },
+  {
+    slug: 'how-to-extract-pages-from-pdf',
+    datePublished: '2026-12-28',
+    dateModified: '2026-12-28',
+    relatedTools: ['extract-pages', 'split-pdf', 'compress-pdf', 'decrypt-pdf'],
+    content: {
+      en: {
+        title: 'Extract Pages from a PDF: Send Only the Pages They Asked For (Free, No Upload)',
+        description:
+          'Extract specific pages from a PDF into one new file, free in your browser with no upload. Page-range syntax like 1, 3, 5-7, printed vs file page numbers, privacy checks, encrypted PDFs and what to do if the extract is still too big.',
+        intro:
+          'They asked for the signed page. Or this month of the bank statement. Or chapter 4 of a 200-page manual. What you have is the whole document, and sending all of it is the lazy option with real costs: the other side sees pages they were never meant to see, the attachment is bigger than it needs to be, and someone has to hunt for the two pages that matter. Extracting pages means picking exactly the pages you want and saving them as one new, smaller PDF, leaving the original untouched. This guide shows how to do it free in your browser — no upload, no account, no watermark — and covers the details that trip people up: how to write page ranges, why the printed page number is often not the file page number, and how to check the result before you send it.',
+        sections: [
+          {
+            heading: 'Extract pages in four steps',
+            paragraphs: [
+              'Open the Extract Pages tool and add your PDF. It takes one file at a time, which is the right shape for this job: you are carving pages out of a single document, not combining several. The tool reads the file in your browser and shows a grid of page thumbnails with page numbers underneath. Click the pages you want — selected pages get a tick and a highlighted border — or type the page numbers into the box above the grid and press Apply. Typing is faster once you know the numbers; clicking is safer when you recognise pages by sight, like a signature page or a chart.',
+              'Then press the extract button and download. You get one new PDF containing only the pages you picked, in their original order, named after your file with _extracted added. Your original PDF is not modified in any way, so if you picked the wrong pages you can simply run it again. There is no sign-up and no watermark, and because everything happens in the browser tab, the document is never uploaded to a server — a point that matters when the file is a contract or a statement.',
+            ],
+            list: [
+              'Add one PDF — it is read locally, never uploaded.',
+              'Pick pages — click thumbnails, or type numbers and press Apply.',
+              'Extract — the selected pages become one new PDF.',
+              'Download and check — open it and count the pages before sending.',
+            ],
+          },
+          {
+            heading: 'How to write page ranges: 1, 3, 5-7',
+            paragraphs: [
+              'The page box understands three things mixed together: single pages, ranges with a hyphen, and commas between them. Writing 1, 3, 5-7 gives you pages 1 and 3 plus pages 5, 6 and 7 — five pages in one file. Spaces after commas are optional. Two conveniences are built in: duplicate pages are removed automatically, so overlapping input like 1-5, 3-8 does not produce page 3 twice; and the result always follows the original document order, so typing 7, 1, 3 still produces pages 1, 3, 7 in that order. If you genuinely need a different order afterwards, that is a job for the Organize PDF tool, not for extraction.',
+              'There are also odd and even shortcuts, as buttons above the grid and as words you can type. They exist for the classic double-sided scanning problem: fronts scanned in one pass, backs in another, or a document where only the odd pages carry content. Typing odd selects every odd page in the file, and it can be combined with explicit pages if needed.',
+              'One limit to know about in very long documents: the first 50 pages get picture thumbnails, and pages beyond that appear as numbered tiles. You can still click those tiles, but for a 300-page report it is far quicker to type the range than to scroll and click. That is exactly what the page box is for.',
+            ],
+          },
+          {
+            heading: 'The printed page number trap',
+            paragraphs: [
+              'Here is the mistake that sends the wrong pages more often than any other. Many documents print page numbers on the pages themselves, and those printed numbers frequently do not match the position of the page inside the file. A report with a cover, a contents page and a preface might print “1” on what is actually the fourth page of the PDF. A scanned book chapter might carry the book’s original numbering, so printed page 142 sits at file position 9. Extraction tools — all of them — count from the first page of the file, because that is the only numbering the file itself knows.',
+              'The reliable workflow is to open the PDF first, jump to the page you want, and note the page number your reader shows for it (the “7 / 42” counter), not the number printed in the footer. Use the reader’s number in the extract box. Then, after downloading, open the extracted file and confirm the first page is really the page you meant. Thirty seconds of checking beats sending page 142’s neighbour to your accountant.',
+            ],
+          },
+          {
+            heading: 'Why sending fewer pages is a privacy habit, not just tidiness',
+            paragraphs: [
+              'Consider what a full document reveals beyond the pages requested. A year of bank statements shows every transaction, balance and account number, when the landlord only asked for proof of one salary payment. A full employment contract shows salary, bonuses and clauses when the other side only needed the signed page. A medical file shows the whole history when only one lab result was requested. Once a file is sent, you cannot unsend the extra pages — they can be forwarded, saved and searched forever.',
+              'Extracting first is the simplest form of data minimisation: the recipient gets what they asked for and nothing else. It also makes you look competent — a two-page file that opens straight onto the relevant page gets processed faster than a 60-page dump with a “see page 37” note. And because extraction here runs locally in your browser, the full sensitive document is not uploaded anywhere in the process either. You can prove that to yourself: load the page, switch on airplane mode, and extract anyway. If it works offline, nothing left your device.',
+            ],
+          },
+          {
+            heading: 'Extract, split or delete? Picking the right tool',
+            paragraphs: [
+              'These three get confused constantly, so here is the plain version. Extract Pages keeps the pages you list and puts them in one new file — use it when the pages you want are the minority, like 3 pages out of 60. Split PDF cuts one document into several separate files, one per range or mode — use it when a single scan actually contains several documents, like twelve monthly statements stapled into one PDF, and each piece needs to be its own file. Delete Pages keeps everything except the pages you list — use it when you want almost the whole document minus a blank page or an outdated appendix.',
+              'Split PDF also has modes extraction does not: every page as its own file, odd and even pages as separate outputs, splitting into a set number of equal parts, and splitting at the document’s bookmarks so each chapter becomes a file. If your goal is one tidy file to send, extraction is almost always the answer; if your goal is many files to archive, split.',
+            ],
+          },
+          {
+            heading: 'Before you send: count, flip, rename',
+            paragraphs: [
+              'Open the extracted PDF and do three quick checks. First, count the pages and compare with what you intended — five pages requested should mean five pages in the file. Second, flip to the first and last page and confirm they are the right ones; off-by-one errors from the printed-number trap show up at the edges. Third, look at the file size. An extract is usually much smaller than the original, but a few scanned pages can still be several megabytes each.',
+              'Then rename the file to say what it is: statement-june-2026.pdf or contract-signed-page.pdf tells the recipient everything, while document_extracted.pdf tells them nothing. Keep your original full document as the record copy — the extract is a sharing copy, and one day you may need the pages you left out.',
+            ],
+          },
+          {
+            heading: 'When extraction fails or the result is still too big',
+            paragraphs: [
+              'The most common failure is a password-protected PDF. Bank statements and payslips are often encrypted, and an encrypted file cannot be opened to take pages out of it. If you know the password — it is frequently your date of birth or an ID number the bank told you about — run the file through the Decrypt PDF tool first, then extract from the unlocked copy. Only do this with documents you have the right to open; the password exists to keep other people out, not to be guessed at.',
+              'If the extracted pages are still too large for email or an upload portal, compress the extract rather than the original: fewer pages means compression has less to do and the result shrinks faster. A signed page or a single statement month rarely needs to be more than a megabyte or two once compressed. And if the pages you need are scattered through a huge scanned file and the browser struggles, work on a computer rather than a phone — very large files are limited by device memory, not by a paywall.',
+            ],
+          },
+        ],
+        faqs: [
+          {
+            question: 'How do I extract only certain pages from a PDF?',
+            answer:
+              'Add the PDF to the Extract Pages tool, click the page thumbnails you want or type them like 1, 3, 5-7 and press Apply, then extract and download. You get one new PDF with just those pages, in original order.',
+          },
+          {
+            question: 'Is extracting pages free, with no watermark?',
+            answer:
+              'Yes. It is free, needs no account, and the downloaded PDF has no watermark. One PDF at a time, processed locally in your browser.',
+          },
+          {
+            question: 'Will my original PDF be changed?',
+            answer:
+              'No. Extraction reads the original and writes a new file containing the selected pages. The source document stays exactly as it was.',
+          },
+          {
+            question: 'Why did I get the wrong pages?',
+            answer:
+              'Almost always the printed-number trap: the number printed on the page differs from its position in the file because of covers and front matter. Use the page counter your PDF reader shows, then check the first and last page of the result.',
+          },
+          {
+            question: 'Can I extract pages from a password-protected PDF?',
+            answer:
+              'Not directly — an encrypted file cannot be opened to remove pages. If you know the password and have the right to open the document, decrypt it first, then extract from the unlocked copy.',
+          },
+          {
+            question: 'What is the difference between extract and split?',
+            answer:
+              'Extract puts the pages you list into one new PDF. Split cuts the document into several separate files, such as one file per chapter or every page on its own. Sending a few pages: extract. Archiving many pieces: split.',
+          },
+          {
+            question: 'Are my files uploaded when I extract pages?',
+            answer:
+              'No. Extraction runs in your browser tab, so contracts and statements stay on your device. Load the page, disconnect from the internet, and it still works — that is the proof.',
+          },
+        ],
+      },
+      zh: {
+        title: 'PDF只发其中几页怎么办？提取页面免费教程（不上传）',
+        description:
+          'PDF只需要发其中几页？免费在线提取页面合成一个新PDF，不上传、免注册、无水印。含页码写法1,3,5-7、印刷页码和文件页码对不上的坑、加密文件处理和提取后核对方法。',
+        intro:
+          '对方只要签字那一页，或者只要这个月的银行流水，或者只要两百页说明书里的第四章。你手里却是整份文件。整份发过去是最省事、也最吃亏的做法：对方看到了本不该看的页，附件比需要的大的多，还得自己在一堆页面里翻找真正要的那两页。提取页面，就是把你要的那几页单独拿出来，另存成一个更小的新 PDF，原文件一动不动。这篇讲怎么在浏览器里免费完成这件事——不上传、免注册、无水印——并把最容易踩的坑说清楚：页码怎么写、为什么页脚印的页码常常和文件里的实际页数对不上、提取完发送前要核对什么。',
+        sections: [
+          {
+            heading: '四步提取出你要的几页',
+            paragraphs: [
+              '打开「提取页面」工具，添加你的 PDF。这个工具一次处理一个文件，正适合这个场景：你是从一份文档里取页，不是把几份拼起来。文件在浏览器本地被读取，页面会以缩略图网格显示，每张图下面标着页码。点选你要的页面，被选中的会出现对勾和高亮边框；也可以在网格上方的输入框里直接填页码，点「应用」。知道页码时打字最快；靠样子认页时点选更稳，比如签字页、带图表的那页，一眼就能认出来。',
+              '然后点提取按钮下载。你得到的是一个只包含所选页面的新 PDF，页序和原文件一致，文件名是原名加 _extracted。原文件不会被修改，选错了重新提取一遍就行。免注册、无水印，而且全程在浏览器里完成，文件不上传到任何服务器——合同、流水这类文件，这一点尤其重要。',
+            ],
+            list: [
+              '添加一个 PDF——本地读取，绝不上传。',
+              '选页——点缩略图，或填页码后点「应用」。',
+              '提取——所选页面合成一个新 PDF。',
+              '下载核对——打开数一遍页数再发送。',
+            ],
+          },
+          {
+            heading: '页码怎么写：1, 3, 5-7',
+            paragraphs: [
+              '页码输入框认三种写法，可以混着用：单个页码、用连字符表示的区间、逗号分隔。写 1, 3, 5-7，得到的就是第 1 页、第 3 页，再加上第 5、6、7 页，一共五页一个文件。逗号后面加不加空格都行。还有两个省心的细节：重复页会自动去重，写成 1-5, 3-8 这种重叠的输入，第 3 页也不会出现两次；结果永远按原文件顺序排列，你写 7, 1, 3，出来的也是 1、3、7 的顺序。真需要调整页序，那是「整理 PDF」工具的活，不是提取时该做的事。',
+              '另外还有奇数页、偶数页的快捷选择，网格上方有按钮，也可以直接在输入框里写 odd 或 even。它解决的是双面扫描的经典问题：正面扫一遍、反面扫一遍，或者文档只有奇数页有内容。填 odd 就是选中文件里所有奇数页，需要时还能和具体页码混写。',
+              '长文档有个细节要知道：前 50 页显示图片缩略图，50 页之后显示的是带页码的方块，照样可以点选。但面对三百页的报告，滚动点选远不如直接填页码区间快——输入框就是为这种情况准备的。',
+            ],
+          },
+          {
+            heading: '最大的坑：页脚印的页码 ≠ 文件里的页码',
+            paragraphs: [
+              '发错页的原因里，这一个占了大头。很多文档页脚印着页码，而这个印刷页码经常和页面在文件中的实际位置对不上。一份报告有封面、目录、前言，印着「1」的那页其实是文件里的第 4 页；扫描的书本章节带着原书页码，印着 142 的那页在文件里可能只是第 9 页。所有提取工具数页码的方式都一样：从文件的第一页数起，因为这是文件自己唯一知道的编号。',
+              '靠谱的做法是先打开 PDF，翻到你要的那页，看阅读器显示的页码计数（比如「7 / 42」里的 7），而不是页脚印的数字。把阅读器的页码填进提取框。下载后再打开提取出的文件，确认第一页确实是你要的那页。花三十秒核对，胜过把 142 页的邻居发给会计之后再解释。',
+            ],
+          },
+          {
+            heading: '只发几页是隐私习惯，不只是图整齐',
+            paragraphs: [
+              '想想整份文件多暴露了什么。一整年的银行流水里有每一笔交易、余额和账号，房东其实只要一笔工资到账的证明。整份劳动合同里有薪资、奖金和各种条款，对方其实只要签字页。整份病历里有全部就诊记录，对方其实只要一张化验单。文件一旦发出去，多发的页就收不回来了——可以被转发、保存、长期检索。',
+              '先提取再发送，是最简单的数据最小化：对方拿到他要的，仅此而已。观感上也完全不同——一个打开就是正文的两页文件，处理速度远快于六十页的大文件加一句「看第 37 页」。而且这里提取在浏览器本地完成，整份敏感文件在处理过程中同样没有上传到任何地方。不信可以自己验证：页面加载完开飞行模式，照样能提取，就说明文件没离开过你的设备。',
+            ],
+          },
+          {
+            heading: '提取、拆分、删页，到底用哪个',
+            paragraphs: [
+              '这三个最容易混，一句话说清。「提取页面」保留你列出的页，合成一个新文件——你要的页是少数时用它，比如六十页里只要三页。「拆分 PDF」把一份文档切成多个独立文件，每个区间或每种模式一份——一个扫描件里其实粘着好几份材料时用它，比如十二个月的账单粘在一个 PDF 里，每份要单独成文件。「删除页面」保留除你列出之外的全部——你要几乎整份、只去掉空白页或过时附件时用它。',
+              '拆分还有提取没有的模式：每页一个文件、奇偶页分别输出、平均切成指定份数、按文档书签切分让每一章成一个文件。目标是发一个整齐的小文件，几乎总是选提取；目标是归档成很多份，就选拆分。',
+            ],
+          },
+          {
+            heading: '发送前三件事：数页数、翻首尾、改文件名',
+            paragraphs: [
+              '打开提取出的 PDF 做三个快速检查。第一数页数，和你打算提取的对照——要五页，文件里就该是五页。第二翻到第一页和最后一页确认没拿错，印刷页码那个坑造成的错位最容易在首尾露馅。第三看文件大小：提取出的文件通常比原文件小很多，但几页扫描件每页仍可能好几 MB。',
+              '然后把文件名改成能说明内容的样子：「2026年6月流水.pdf」「合同签字页.pdf」对方一看就懂，「document_extracted.pdf」什么都说明不了。原文件留好当存档底本——提取件是分享副本，哪天你可能还需要当初没发的那几页。',
+            ],
+          },
+          {
+            heading: '提取失败、或提取完还是太大怎么办',
+            paragraphs: [
+              '最常见的失败原因是文件加密。银行流水、工资单经常带密码，加密文件打不开，自然取不出页面。如果你知道密码——常见的是生日或银行告知过的证件号——先用「解密 PDF」工具解锁，再从解锁后的副本提取。前提是你有权打开这份文件；密码是用来挡外人的，不是用来猜的。',
+              '提取出的几页还是超过邮箱或平台上限时，压缩提取件而不是原文件：页数少，压缩更快，效果也更明显。一页签字页或一个月的流水，压缩后很少需要超过一两 MB。如果要在巨大的扫描文件里挑散落的几页、手机浏览器吃力，就换电脑处理——超大文件受的是设备内存限制，不是付费墙。',
+            ],
+          },
+        ],
+        faqs: [
+          {
+            question: '怎么只提取 PDF 的其中几页？',
+            answer:
+              '把 PDF 添加到「提取页面」工具，点选缩略图，或填 1, 3, 5-7 这样的页码点「应用」，然后提取下载。得到的是一个只含这些页面、页序与原文件一致的新 PDF。',
+          },
+          {
+            question: '提取页面免费吗？有水印吗？',
+            answer:
+              '免费，免注册，下载的 PDF 无水印。一次处理一个 PDF，在浏览器本地完成。',
+          },
+          {
+            question: '原文件会被改动吗？',
+            answer:
+              '不会。提取是读取原文件、把所选页面写成新文件，原文档保持原样。',
+          },
+          {
+            question: '为什么提取出来的页不对？',
+            answer:
+              '基本都是印刷页码的坑：页脚印的数字和页面在文件中的位置不一致，因为前面有封面目录。应该用阅读器显示的页码计数，提取后再核对首尾页。',
+          },
+          {
+            question: '加密的 PDF 能提取页面吗？',
+            answer:
+              '不能直接提取，加密文件打不开就取不出页。如果你知道密码且有权打开，先解密，再从解锁副本提取。',
+          },
+          {
+            question: '提取和拆分有什么区别？',
+            answer:
+              '提取把你列出的页合成一个新 PDF；拆分把文档切成多个独立文件，比如每章一份或每页一份。发几页用提取，归档多份用拆分。',
+          },
+          {
+            question: '提取时文件会上传吗？',
+            answer:
+              '不会。提取在浏览器本地运行，合同流水都留在你的设备上。页面加载完断网照样能提取，就是证明。',
+          },
+        ],
+      },
+    },
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {
