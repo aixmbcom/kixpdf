@@ -846,6 +846,17 @@ export const guides: Guide[] = [
   },
 ];
 
+/**
+ * Guides newest-first for index/listing pages: sort by datePublished
+ * descending (dateModified breaks ties), so a newly added guide always
+ * appears at the top of the list regardless of its position above.
+ */
+export const guidesByNewest: Guide[] = [...guides].sort(
+  (a, b) =>
+    b.datePublished.localeCompare(a.datePublished) ||
+    b.dateModified.localeCompare(a.dateModified),
+);
+
 export function getGuide(slug: string): Guide | undefined {
   return guides.find((g) => g.slug === slug);
 }

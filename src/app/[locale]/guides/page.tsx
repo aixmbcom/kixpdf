@@ -5,7 +5,7 @@ import { setRequestLocale } from 'next-intl/server';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { siteConfig } from '@/config/site';
-import { GUIDE_LOCALES, guides, isGuideLocale, type GuideLocale } from '@/config/guides';
+import { GUIDE_LOCALES, guidesByNewest, isGuideLocale, type GuideLocale } from '@/config/guides';
 import type { Locale } from '@/lib/i18n/config';
 
 export function generateStaticParams() {
@@ -79,7 +79,7 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: copy.title,
-    itemListElement: guides.map((guide, i) => ({
+    itemListElement: guidesByNewest.map((guide, i) => ({
       '@type': 'ListItem',
       position: i + 1,
       name: guide.content[locale].title,
@@ -98,7 +98,7 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
               {copy.intro}
             </p>
             <div className="space-y-6">
-              {guides.map((guide) => {
+              {guidesByNewest.map((guide) => {
                 const c = guide.content[locale];
                 return (
                   <article
