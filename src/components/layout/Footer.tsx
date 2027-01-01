@@ -172,7 +172,7 @@ export const Footer: React.FC<FooterProps> = ({ locale }) => {
 
         {/* Copyright */}
         <div className="pt-8 border-t border-[hsl(var(--color-border))] flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-sm text-[hsl(var(--color-muted-foreground))]">
+          <p className="text-sm text-[hsl(var(--color-muted-foreground))]" suppressHydrationWarning>
             {t('footer.copyright', { year: currentYear })}
           </p>
           <div className="flex items-center gap-6">
